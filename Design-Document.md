@@ -11,8 +11,90 @@ This is a design document for an Android app 'I'm pine thank you'
 
 
 ## Class Diagram
-<em>TBD</em>
 
+### Android/ Java Frontend
+
+**1. User Class**
+
+- **Attributes:** 
+  - `userId: Integer`
+  - `username: String`
+  - `password: String`
+  - `email: String`
+- **Methods:** 
+  - `login()`
+  - `logout()`
+  - `register()`
+  - `editProfile()`
+
+**2. Avatar Class**
+
+- **Attributes:** 
+  - `avatarId: Integer`
+  - `userId: Integer`
+  - `customizationDetails: String`
+- **Methods:** 
+  - `customizeAvatar()`
+
+**3. Farm Class**
+
+- **Attributes:** 
+  - `farmId: Integer`
+  - `userId: Integer`
+  - `pineappleStatus: String`
+- **Methods:** 
+  - `updateStatus()`
+  - `customizeFarm()`
+
+**4. Diary Class**
+
+- **Attributes:** 
+  - `entryId: Integer`
+  - `userId: Integer`
+  - `weatherData: String`
+  - `entryText: String`
+  - `date: Date`
+- **Methods:** 
+  - `createEntry()`
+  - `editEntry()`
+  - `deleteEntry()`
+
+### Django/ Python Backend
+
+**1. UserModel**
+
+- **Attributes:** 
+  - `userId: Integer`
+  - `username: String`
+  - `password: String`
+  - `email: String`
+- **Methods:** 
+  - `createUser()`
+  - `deleteUser()`
+  - `updateUser()`
+  - `retrieveUser()`
+
+**2. FriendModel**
+
+- **Attributes:** 
+  - `userId: Integer`
+  - `friendId: Integer`
+- **Methods:** 
+  - `addFriend()`
+  - `removeFriend()`
+
+**3. NotificationModel**
+
+- **Attributes:** 
+  - `notificationId: Integer`
+  - `userId: Integer`
+  - `message: String`
+  - `timestamp: DateTime`
+- **Methods:** 
+  - `sendNotification()`
+  - `deleteNotification()`
+
+_**Note: Frameworks could change and will be noted on wiki when that's the case**_
 
 ## Data Model
 ![I'm_pine_thank_you-ER diagram](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/5ec59446-ab35-4879-8988-b6d8121071eb)
@@ -236,4 +318,35 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 <img width="465" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/6ff8a48e-7900-400f-8ca9-b77cf710df11">
 
 # Testing Plan
-<em>TBD</em>
+
+Starting from Iteration 3, our testing plan will ensure the robustness and reliability of the "I'm Pine Thank You" app. Below are the detailed strategies for unit, integration, and acceptance testing:
+
+## Unit Testing & Integration Testing
+
+### Framework to be Used:
+
+**Unit Testing:** 
+
+- JUnit (for Android/Java frontend) and pytest (for Django backend)
+
+**Integration Testing:**
+
+- Espresso (for Android) and Django Test Client (for backend)
+
+_**Note: Frameworks could change and will be noted on wiki when that's the case**_
+
+**Coverage Goals:**
+
+- Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested.
+
+- Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
+
+**Strategies:**
+
+**Unit Testing:**
+
+- Test the smallest parts of the application in isolation (e.g., functions, classes).
+
+**Integration Testing:**
+
+- Ensure that the different modules/parts of the application work together.
