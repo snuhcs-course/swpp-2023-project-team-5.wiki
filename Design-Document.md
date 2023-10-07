@@ -18,9 +18,9 @@ This is a design document for an Android app 'I'm pine thank you'
 ![I'm_pine_thank_you-ER diagram](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/5ec59446-ab35-4879-8988-b6d8121071eb)
 
 
-## Implemantation Detail
+## Implementation Detail
 
-+ **App**  
+- **App**  
 Android app 'I'm pine thank you' is developed with JAVA.
 
   ---
@@ -29,14 +29,28 @@ Android app 'I'm pine thank you' is developed with JAVA.
 
   --- 
 
-+ **Server**  
+- **Server**  
 The server used Django-Rest-Framework (DRF) to power rest-API server and it is hosted on an AWS EC2 instance, offering scalability and reliability.
 
-+ **Database**  
+- **Database**  
 Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with our server.
 
-+ **Machine Learning Model**  
-TBD
+- **Machine Learning Model**  
+   1. **Naive Data Analysis**
+      - Utilizing linear regression to determine the approximate correlation between input and output.
+      - Conducting correlation analysis to figure out the relationships among input variables.
+   2. **Reducing Variable**
+      - Applying the Granger-Causality test for variable reduction.
+   3. **Stationarity**
+      - Employing differencing methods to make data stationary for training.
+   4. **Data Augmenting Methods**
+      - Implementing data augmenting methods to increase the amount of training data.
+   5. **Prediction Model**
+      - Building prediction models by splitting data into train and test sets.
+      - Utilizing the VAR model, VARIMA model, and LSTM for predictions.
+   6. **Model Accuracy Assessment**
+      - Evaluating the accuracy of the prediction model through error metrics.
+      - Checking for overfitting.
 
 
 ## API List
