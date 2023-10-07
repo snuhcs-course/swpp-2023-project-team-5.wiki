@@ -22,9 +22,9 @@ I'm Pine Thank You
 
 ## Abstract
 
-I'm Pine Thank You" is a friendly app that offers a fun and new hobby to young people – growing pineapples! The app gives everyone a break from screen time and a chance to develop responsibility while taking care of a plant. It's a peaceful pastime that also lets you see how your friends are doing with their own pineapple plants.
+I'm Pine Thank You" is a friendly app that offers a fun and new hobby to young people – **growing real pineapples**! The app gives everyone a break from screen time and a chance to develop responsibility while taking care of a plant. It's a peaceful pastime that also lets you see how your friends are doing with their own pineapple plants.
 
-The app is not just about growing a plant but about enjoying a fresh, new activity. While taking care of their pineapples, users can also enjoy the quiet time away from the busy digital world, focusing on something simple and relaxing. The friendly peek into friends' pineapple journeys adds a light touch of connection, making growing your pineapple not only a personal hobby but also a shared joy with friends. It's about balancing a calm personal hobby with a simple and enjoyable way to stay connected.
+The app is not just about growing a plant but about enjoying a fresh, new activity. While taking care of their pineapples, users can also enjoy the quiet time away from the busy digital world, focusing on something simple and relaxing. The friendly peek into friends' pineapple journeys adds a light touch of connection, making growing your pineapple not only a personal hobby but also a shared joy with friends. 
 
 ## Customer
 
