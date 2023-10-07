@@ -89,5 +89,105 @@ TBD
 |-----------------------|-------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------|
 | `/api/disease`        | POST        | Calculate disease probability| Plant ID<br>humidity (float, optional)<br>temperature (float, optional)<br>last_watered_days (int, optional) | 200 OK, 400 Bad Request    | Probability of disease (%)|
 
+## Frontend Design
+
+1. Log in Page
+
+- Log in (for the registered user only).
+- If the user inputs the valid “id”, “password’ and clicks on “Login” button, the user is redirected to the home page.
+- For new users, clicking on the “Create Account” button will redirect them to the Sign Up Page.
+
+2. Sign up Page
+
+- Sign up.
+- If the user inputs “name”, “id”, “password”, “password confirm”, and clicks on the “Sign Up” button, the user is redirected to the Login page.
+
+3. Tutorial Page
+
+- A few pages to introduce new users to the app's features.
+
+4. Home/Main Page:
+
+- Manage pineapple avatar, farm view, user information, settings, and editing
+- If the user clicks on the edit icon, the user can customize Avatar/Farm on Edit Avatar/Farm Page.
+- If the user clicks on the settings icon, the user can view/edit the settings. 
+- If the user clicks on the Pineapple image icon, the user is redirected to the Pineapple Diary List Page, and can write a new diary, view the existing diary list, view/edit the selected diary.
+- If the user clicks on the “Prediction Model” icon, the user can input necessary data to predict pineapple disease and view prediction results & recommendations.
+- If the user clicks on the “Friends” icon, the user can view the friend list, search for new friends and send friend requests, view the friend home page and his/her diaries.
+- If the user clicks on the “Notification” icon, the user can view the incoming notifications. 
+- If the user clicks on the “User Profile” icon, the user can view/edit personal profile.  
+
+5. Edit Avatar/Farm Page:
+
+- The user can edit/customize Avatar/Farm information by clicking on the “Edit” icons, respectively. Clicking on the “Edit” icon redirects users to Edit Avatar/Farm Page.
+
+6. Edit Avatar, Edit Farm Page:
+ 
+- The user can choose from different Avatar/Farm icons, clicking on the “Save” button will reflect the changes.
+
+7. New Diary Page:
+
+- The user can input title, date, category, weather(default value is used in case of no input) data and write a diary below. 
+If the user clicks on the “Save” button, the new diary is added to the Pineapple Diary List.
+
+8. Pineapple Diary List Page:
+
+- The user can view the existing Pineapple Diary List.
+- If the user clicks on the + icon, the user is redirected to the New Diary Page, and can write a new diary.
+- If the user clicks on one of the diaries in the list, the user is redirected to the Diary Detail page, and can view the clicked diary in detail. 
+
+9. Diary Detail page:
+
+- The user can view the previously clicked Pineapple Diary, including its title, date, category, weather. 
+- Editing the information is enabled, and clicking on the “Save” button will reflect the changes.
+
+10. Input Page:
+
+- The user can input temperature, humidity, rainfall, soil characteristics, wind, sunlight data to predict pineapple disease.
+- If the user clicks on the “Submit” button, the user is redirected to the Output Result Page, and can view prediction results & recommendations.
+
+11. Output Result Page:
+
+- The user can view brief pineapple disease prediction results & recommendations based on the imputed data from the Input Page.
+- If the user clicks on the “More” button, the user can view more detailed information on prediction results & recommendations, respectively.
+
+12. Prediction Result Details, Recommendation Details Page: 
+
+- The user can view detailed information on prediction results & recommendations, respectively.
+
+13. Friend list Page:
+
+- The user can view the friend list. 
+- If the user clicks on one of the friends in the list, the user is redirected to the Friends Home and Diary Page and can view the friend’s pine farm and pine diary.
+- If the user clicks on “Add New Friend”, the user is redirected to Add/Search Friend Page and can search/add friends.
+
+14.  Add/Search Friend Page
+
+- The user can search with the username, and the relevant user list appears as the search result.
+- If the user clicks on one of the add friend icons, that user is added to the Friend list Page. 
+
+15. Friends Home and Diary Page
+
+- The user can view the friend’s pine farm and pine diary list.
+- If the user clicks on one of the friend’s diary lists, the user is redirected to the Friends Diary Detail Page and can view that diary in detail. 
+
+16. Friends Diary Detail Page
+
+- The user can view the previously clicked friend’s Pineapple Diary, including its title, date, category, weather. 
+
+17. Notification Page
+
+- The user can view all the incoming notifications. 
+
+18. App Settings Page
+
+- The user can view/edit app settings. 
+
+19. User Profile Page
+
+- The user can view User Image, User Name, User ID.
+- The user can edit User Image, User Name, User ID by clicking on the “Edit” icon, respectively.
+
 
 ## Testing Plan
+<em>TBD</em>
