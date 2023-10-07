@@ -94,7 +94,7 @@ This is a design document for an Android app 'I'm pine thank you'
   - `sendNotification()`
   - `deleteNotification()`
 
-_**Note: Frameworks could change and will be noted on wiki when that's the case**_
+_**Note: Class Diagram could change and will be noted on wiki when that's the case**_
 
 ## Data Model
 ![I'm_pine_thank_you-ER diagram](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/5ec59446-ab35-4879-8988-b6d8121071eb)
