@@ -1,10 +1,10 @@
 This is a design document for an Android app 'I'm pine thank you'
 
-## Document History
+# Document History
 
 + Version 1.0 (Latest)
 
-## System Design
+# System Design
 
 ## System Architecture
 ![Service Architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/2f1e42c3-a253-4122-b17d-557782230533)
@@ -89,7 +89,7 @@ TBD
 |-----------------------|-------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------|
 | `/api/disease`        | POST        | Calculate disease probability| Plant ID<br>humidity (float, optional)<br>temperature (float, optional)<br>last_watered_days (int, optional) | 200 OK, 400 Bad Request    | Probability of disease (%)|
 
-## Frontend Design
+# Frontend Design
 
 1. Log in Page
 
@@ -189,5 +189,5 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 - The user can edit User Image, User Name, User ID by clicking on the “Edit” icon, respectively.
 
 
-## Testing Plan
+# Testing Plan
 <em>TBD</em>
