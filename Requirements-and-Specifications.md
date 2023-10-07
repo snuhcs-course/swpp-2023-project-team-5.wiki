@@ -6,15 +6,15 @@ I'm Pine Thank You
 
 ## Team Members
  
- • Hunsung Kim 2018-10649
+- Hunsung Kim 2018-10649
 
- • Taekmin Kim 2014-10056
+- Taekmin Kim 2014-10056
 
- • Kaheun Lee 2018-19981
+- Kaheun Lee 2018-19981
 
- • Hyunsoo Ko 2021-16683
+- Hyunsoo Ko 2021-16683
 
- • Hyungseok Choi 2017-17935
+- Hyungseok Choi 2017-17935
 
 ## Abstract
 
@@ -72,13 +72,11 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **Extensions:**
 
-   1a. Login/Registration credentials are incorrect or invalid.
-
-    - User is prompted to try again or reset password.
+- 1a. Login/Registration credentials are incorrect or invalid - User is prompted to try again or reset password.
 
 ### Use Case 2: Customizing Avatar and Farm on Home Screen
 
-##Goal:
+**Goal:**
 
 - User desires to personalize the appearance of their avatar and farm.
 
@@ -95,15 +93,11 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **Extensions:**
 
-   3a. Selected modification cannot be saved/applied.
-
-   - User is notified and asked to try a different modification.
+   - 3a. Selected modification cannot be saved/applied - User is notified and asked to try a different modification.
 
 ** Variations:**
 
-   3b. User decides to cancel modifications.
-    
-   - No changes are saved, and user remains on Home Screen.
+   - 3b. User decides to cancel modifications - No changes are saved, and user remains on Home Screen.
 
 ### Use Case 3: Utilizing Pineapple Disease Prediction Model
 
@@ -122,8 +116,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
    3. System provides output indicating disease likelihood and preventative measures.
 
 **Extensions:**
-    2a. Input data is insufficient or incorrect.
-    - User is prompted to review and correct data.
+- 2a. Input data is insufficient or incorrect - User is prompted to review and correct data.
 
 ### Use Case 4: Adding, Viewing, and Interacting with Friends
 
@@ -142,15 +135,11 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **Extensions:**
 
-   2a. Friend cannot be found/added.
-
-   - User is notified and suggested to verify user ID.
+- 2a. Friend cannot be found/added - User is notified and suggested to verify user ID.
 
 **Variations:**
 
-   2b. User decides to remove a friend.
-
-   - Friend is removed from the friend list.
+- 2b. User decides to remove a friend - Friend is removed from the friend list.
 
 ### Use Case 5: Receiving and Interacting with Notifications
 
@@ -169,13 +158,11 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **Extensions:**
 
-   2a. Notification cannot redirect user due to an error.
-    - User is informed about the error and asked to navigate manually.
+- 2a. Notification cannot redirect user due to an error - User is informed about the error and asked to navigate manually.
 
 **Variations:**
 
-   2b. User decides to disable specific notifications.
-    - User will no longer receive this type of notification.
+- 2b. User decides to disable specific notifications - User will no longer receive this type of notification.
 
 ## User Stories
 
@@ -258,15 +245,15 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 ## Non-Functional Requirements
 
    1. **Usability:**
-     - The app should feature an intuitive, user-friendly interface to ensure it is accessible to users without a deep technical background or specialized knowledge in plant cultivation.
-     - Tutorials should be easy to understand, visually engaging, and provide clear, step-by-step instructions for users.
+    - The app should feature an intuitive, user-friendly interface to ensure it is accessible to users without a deep technical background or specialized knowledge in plant cultivation.
+    - Tutorials should be easy to understand, visually engaging, and provide clear, step-by-step instructions for users.
    2. **Performance:**
-     - The app should load within 3 seconds to provide a smooth user experience.
-     - The prediction model should return results in a reasonable time frame, let's say within 5 seconds, to keep users engaged.
+    - The app should load within 3 seconds to provide a smooth user experience.
+    - The prediction model should return results in a reasonable time frame, let's say within 5 seconds, to keep users engaged.
    3. **Scalability**
-     - The app should support up to 10,000 concurrent users at launch, allowing room for initial growth without compromising performance. 
+    - The app should support up to 10,000 concurrent users at launch, allowing room for initial growth without compromising performance. 
    4. **Compatibility:**
-     - The app should be compatible with the latest three versions of Android OS to accommodate a majority of users while considering the    rapid updates of mobile OS.
+    - The app should be compatible with the latest three versions of Android OS to accommodate a majority of users while considering the    rapid updates of mobile OS.
 
 ## Wireframe
 
