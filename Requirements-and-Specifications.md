@@ -1,32 +1,32 @@
-Software Development Principles and Practice 2023 ** **
+**Software Development Principles and Practice 2023**
 
-**Project Requirements and Specifications**
+**Requirements and Specifications**
 
-![](RackMultipart20231007-1-a3sc4r_html_53c4f93dfb5c8861.png)
 
-##Service Name
+## Service Name
 
 I'm Pine Thank You
 
-##Team Members
 
-• Hunsung Kim 2018-10649
+## Team Members
+ 
+ • Hunsung Kim 2018-10649
 
-• Taekmin Kim 2014-10056
+ • Taekmin Kim 2014-10056
 
-• Kaheun Lee 2018-19981
+ • Kaheun Lee 2018-19981
 
-• Hyunsoo Ko 2021-16683
+ • Hyunsoo Ko 2021-16683
 
-• Hyungseok Choi 2017-17935
+ • Hyungseok Choi 2017-17935
 
-##Abstract
+## Abstract
 
 I'm Pine Thank You" is a friendly app that offers a fun and new hobby to young people – growing pineapples! The app gives everyone a break from screen time and a chance to develop responsibility while taking care of a plant. It's a peaceful pastime that also lets you see how your friends are doing with their own pineapple plants.
 
 The app is not just about growing a plant but about enjoying a fresh, new activity. While taking care of their pineapples, users can also enjoy the quiet time away from the busy digital world, focusing on something simple and relaxing. The friendly peek into friends' pineapple journeys adds a light touch of connection, making growing your pineapple not only a personal hobby but also a shared joy with friends. It's about balancing a calm personal hobby with a simple and enjoyable way to stay connected.
 
-##Customer
+## Customer
 
 **General Audience**
 
@@ -40,7 +40,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 - Users who are looking for activities that contribute to mental well-being and offer a break from fast-paced daily life.
 - School or community groups that might use the app as a fun, interactive learning tool about plant growth and taking care of a living organism. This could be particularly engaging for projects related to biology or environmental science.
 
-##Competitive Landscape
+## Competitive Landscape
 
 |
  | I'm Pine Thank You | Planta | Florish |
@@ -53,36 +53,36 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 | Weather Integration | o | o | o |
 | Friend Invite & Sharing | o | o | o |
 
-##Use Cases
+## Use Cases
 
-##Use Case 1: Registering and Logging into the App
+### Use Case 1: Registering and Logging into the App
 
-**Goal:**
+ • **Goal:**
 
 User wants to create an account and log into the app to access personalized features.
 
-**Primary Actor:**
+ • **Primary Actor:**
 
 New User
 
-**Precondition:**
+ • **Precondition:**
 
 App is installed and opened.
 
-**Main Success Scenario:**
+ • **Main Success Scenario:**
 
 1. User selects the option to create an account or log in.
 2. User provides necessary details and completes the registration/log-in process.
 3. User is navigated to the Home Screen.
 
-**Extensions:**
+ • **Extensions:**
 
 1a. Login/Registration credentials are incorrect or invalid.
  - User is prompted to try again or reset password.
 
-##Use Case 2: Customizing Avatar and Farm on Home Screen
+### Use Case 2: Customizing Avatar and Farm on Home Screen
 
-##Goal:
+ • ##Goal:
 
 User desires to personalize the appearance of their avatar and farm.
 
@@ -108,7 +108,7 @@ User
 3b. User decides to cancel modifications.
  - No changes are saved, and user remains on Home Screen.
 
-##Use Case 3: Utilizing Pineapple Disease Prediction Model
+### Use Case 3: Utilizing Pineapple Disease Prediction Model
 
 **Goal:**
 
@@ -127,7 +127,7 @@ User wishes to predict the likelihood of diseases affecting their pineapple.
  2a. Input data is insufficient or incorrect.
  - User is prompted to review and correct data.
 
-##Use Case 4: Adding, Viewing, and Interacting with Friends
+### Use Case 4: Adding, Viewing, and Interacting with Friends
 
 **Goal:**
 
@@ -154,7 +154,7 @@ User
 
 - Friend is removed from the friend list.
 
-##Use Case 5: Receiving and Interacting with Notifications
+### Use Case 5: Receiving and Interacting with Notifications
 
 **Goal:**
 
@@ -179,9 +179,9 @@ User
 2b. User decides to disable specific notifications.
  - User will no longer receive this type of notification.
 
-##User Stories
+## User Stories
 
-##1. Login & Onboarding
+### 1. Login & Onboarding
 
 **User Story:**
 As a new user, I want to sign up and log in, so that I can have personalized access to the app.
@@ -198,7 +198,7 @@ As a new user, I want to go through a tutorial after logging in for the first ti
 
 Given it is my first time logging in, When I access the app, Then I am presented with a tutorial explaining key features.
 
-##2. Home Screen & Avatar Customization
+### 2. Home Screen & Avatar Customization
 
 **User Story:**
 
@@ -208,7 +208,7 @@ As a user, I want to see and customize my pineapple avatar and farm, so that I c
 
 Given I am on the home screen, When I tap the edit button, Then I can modify elements of my avatar and farm.
 
-##3. Pineapple Diary with Automated and Manual Weather Data Entry
+### 3. Pineapple Diary with Automated and Manual Weather Data Entry
 
 **User Story:**
 
@@ -226,7 +226,7 @@ As a user, I want to be able to manually input or edit the environmental data, s
 
 Given I am in the diary entry screen with auto-filled weather data, When I choose to edit the environmental data, Then I can modify the values before saving the entry.
 
-##4. Prediction Model
+### 4. Prediction Model
 
 **User Story:**
 
@@ -236,7 +236,7 @@ As a user, I want to access a prediction model for pineapple diseases, so that I
 
 Given I have entered all necessary input data for the model, When I submit the data, Then I receive an output indicating the likelihood of disease and any recommended preventive actions.
 
-##5. Friends Feature & Interactivity
+### 5. Friends Feature & Interactivity
 
 **User Story:**
 
@@ -246,7 +246,7 @@ As a user, I want to add friends, view their farms, and interact with their entr
 
 Given I have entered a friend's user ID, When I send a friend request, Then upon acceptance, we become connected, and I can view and interact with their content.
 
-##6. Notifications
+### 6. Notifications
 
 **User Story:**
 
@@ -256,7 +256,7 @@ As a user, I want to receive relevant push notifications, so that I stay informe
 
 Given an event triggering a notification has occurred (e.g., friend request, watering reminder), When I am not actively using the app, Then I receive a push notification alerting me of the event.
 
-##Non-Functional Requirements
+## Non-Functional Requirements
 
 1. **Usability:**
   - The app should feature an intuitive, user-friendly interface to ensure it is accessible to users without a deep technical background or specialized knowledge in plant cultivation.
@@ -269,5 +269,5 @@ Given an event triggering a notification has occurred (e.g., friend request, wat
 4. **Compatibility:**
   - The app should be compatible with the latest three versions of Android OS to accommodate a majority of users while considering the rapid updates of mobile OS.
 
-##Wireframe**
+## Wireframe
 
