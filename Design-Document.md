@@ -1,10 +1,10 @@
 This is a design document for an Android app 'I'm pine thank you'
 
-# Document History
+## Document History
 
 + Version 1.0 (Latest)
 
-# System Design
+## System Design
 
 ## System Architecture
 ![Service Architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/2f1e42c3-a253-4122-b17d-557782230533)
