@@ -1,8 +1,3 @@
-**Software Development Principles and Practice 2023**
-
-**Requirements and Specifications**
-
-
 ## Service Name
 
 I'm Pine Thank You
