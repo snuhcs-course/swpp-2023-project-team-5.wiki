@@ -1,6 +1,6 @@
 This is a design document for an Android app 'I'm pine thank you'
 
-## Document History
+# Document History
 
 + Version 1.0 (Latest)
 
@@ -74,7 +74,7 @@ TBD
 | `/api/posts`                          | DELETE      | Delete a post                     | User ID, Post ID                            | 204 No Content<br>404 Not Found   | N/A                   |
 
 
-## Follow Group
+### Follow Group
 
 | Endpoint                            | HTTP Method | Description                                                           | Request Parameters                | Response Status Codes           | Response Body           |
 |-------------------------------------|-------------|-----------------------------------------------------------------------|-----------------------------------|---------------------------------|-------------------------|
@@ -83,11 +83,11 @@ TBD
 | `/api/follows`                      | DELETE      | Unfollow a user                                                       | Target User ID                    | 204 No Content<br>404 Not Found | N/A                     |
 
 
-### Deasease Predict Group
+### Disease Predict Group
 
 | Endpoint              | HTTP Method | Description                  | Request Parameters                                                                                           | Response Status Codes      | Response Body             |
 |-----------------------|-------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------|
 | `/api/disease`        | POST        | Calculate disease probability| Plant ID<br>humidity (float, optional)<br>temperature (float, optional)<br>last_watered_days (int, optional) | 200 OK, 400 Bad Request    | Probability of disease (%)|
 
 
-# Testing Plan
+## Testing Plan
