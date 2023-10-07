@@ -170,17 +170,17 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 
 <img width="1083" alt="prediction model" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/720ed7f8-4964-4d5b-b070-5831b2d6e94d">
 
-**10. Input Page**
+**1. Input Page**
 
 - The user can input temperature, humidity, rainfall, soil characteristics, wind, sunlight data to predict pineapple disease.
 - If the user clicks on the “Submit” button, the user is redirected to the Output Result Page, and can view prediction results & recommendations.
 
-**11. Output Result Page**
+**2. Output Result Page**
 
 - The user can view brief pineapple disease prediction results & recommendations based on the imputed data from the Input Page.
 - If the user clicks on the “More” button, the user can view more detailed information on prediction results & recommendations, respectively.
 
-**12. Prediction Result Details, Recommendation Details Page**
+**3. Prediction Result Details, Recommendation Details Page**
 
 - The user can view detailed information on prediction results & recommendations, respectively.
 
