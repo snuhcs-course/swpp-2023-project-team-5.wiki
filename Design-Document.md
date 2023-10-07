@@ -335,13 +335,13 @@ Starting from Iteration 3, our testing plan will ensure the robustness and relia
 
 _**Note: Frameworks could change and will be noted on wiki when that's the case**_
 
-**Coverage Goals:**
+### Coverage Goals:
 
 - Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested.
 
 - Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
 
-**Strategies:**
+### Strategies:
 
 **Unit Testing:**
 
