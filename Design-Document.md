@@ -321,9 +321,7 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 
 Starting from Iteration 3, our testing plan will ensure the robustness and reliability of the "I'm Pine Thank You" app. Below are the detailed strategies for unit, integration, and acceptance testing:
 
-## Unit Testing & Integration Testing
-
-### Framework to be Used:
+## Framework to be Used:
 
 **Unit Testing:** 
 
@@ -335,13 +333,73 @@ Starting from Iteration 3, our testing plan will ensure the robustness and relia
 
 _**Note: Frameworks could change and will be noted on wiki when that's the case**_
 
-### Coverage Goals:
+## Acceptance testing:
+
+### 1. Login & Onboarding
+
+**User Story:**
+
+As a new user, I want to sign up and log in, so that I can have personalized access to the app.
+
+**Acceptance Criteria:**
+
+Given I have entered valid sign-up information, When I attempt to create a new account, Then my account is created, and I am logged into the app.
+
+### 2. Home Screen & Avatar Customization
+
+**User Story:**
+
+As a user, I want to see and customize my pineapple avatar and farm, so that I can create a personalized and engaging environment.
+
+**Acceptance Criteria:**
+
+Given I am on the home screen, When I tap the edit button, Then I can modify elements of my avatar and farm.
+
+### 3. Pineapple Diary with Automated and Manual Weather Data Entry
+
+**User Story:**
+
+As a user, I want the app to automatically fetch and populate the current weather data when I'm writing a new diary entry, so that I can log environmental conditions effortlessly.
+
+**Acceptance Criteria:**
+
+Given I am creating a new diary entry, When I access the entry screen, Then the weather data fields are automatically filled with the current local weather data.
+
+**User Story:**
+
+As a user, I want to be able to manually input or edit the environmental data, so that I can ensure accuracy and personalization of the data.
+
+**Acceptance Criteria:**
+
+Given I am in the diary entry screen with auto-filled weather data, When I choose to edit the environmental data, Then I can modify the values before saving the entry.
+
+### 4. Prediction Model
+
+**User Story:**
+
+As a user, I want to access a prediction model for pineapple diseases, so that I can understand and potentially mitigate risks to my pineapple’s health.
+
+**Acceptance Criteria:**
+
+Given I have entered all necessary input data for the model, When I submit the data, Then I receive an output indicating the likelihood of disease and any recommended preventive actions.
+
+### 5. Friends Feature & Interactivity
+
+**User Story:**
+
+As a user, I want to add friends, view their farms, and interact with their entries, so that I can share and engage with their pineapple-growing experiences.
+
+**Acceptance Criteria:**
+
+Given I have entered a friend’s user ID, When I send a friend request, Then upon acceptance, we become connected, and I can view and interact with their content.
+
+## Coverage Goals:
 
 - Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested.
 
 - Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
 
-### Strategies:
+## Strategies:
 
 **Unit Testing:**
 
