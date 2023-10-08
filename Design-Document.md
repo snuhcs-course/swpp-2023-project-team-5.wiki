@@ -321,18 +321,6 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 
 Starting from Iteration 3, our testing plan will ensure the robustness and reliability of the "I'm Pine Thank You" app. Below are the detailed strategies for unit, integration, and acceptance testing:
 
-## Framework to be Used:
-
-**Unit Testing:** 
-
-- JUnit (for Android/Java frontend) and pytest (for Django backend)
-
-**Integration Testing:**
-
-- Espresso (for Android) and Django Test Client (for backend)
-
-_**Note: Frameworks could change and will be noted on wiki when that's the case**_
-
 ## Acceptance testing:
 
 ### 1. Login & Onboarding
@@ -393,13 +381,28 @@ As a user, I want to add friends, view their farms, and interact with their entr
 
 Given I have entered a friend’s user ID, When I send a friend request, Then upon acceptance, we become connected, and I can view and interact with their content.
 
-## Coverage Goals:
+## Unit Testing & Integration Testing
+
+### Framework to be Used:
+
+**Unit Testing:** 
+
+- JUnit (for Android/Java frontend) and pytest (for Django backend)
+
+**Integration Testing:**
+
+- Espresso (for Android) and Django Test Client (for backend)
+
+_**Note: Frameworks could change and will be noted on wiki when that's the case**_
+
+
+### Coverage Goals:
 
 - Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested.
 
 - Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
 
-## Strategies:
+### Strategies:
 
 **Unit Testing:**
 
