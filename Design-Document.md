@@ -398,7 +398,7 @@ _**Note: Frameworks could change and will be noted on wiki when that's the case*
 
 ### Coverage Goals:
 
-- Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested.
+- Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested
 
 - Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
 
@@ -406,8 +406,8 @@ _**Note: Frameworks could change and will be noted on wiki when that's the case*
 
 **Unit Testing:**
 
-- Test the smallest parts of the application in isolation (e.g., functions, classes).
+- Test the smallest parts of the application in isolation (e.g., functions, classes)
 
 **Integration Testing:**
 
-- Ensure that the different modules/parts of the application work together.
+- Ensure that the different modules/parts of the application work together
