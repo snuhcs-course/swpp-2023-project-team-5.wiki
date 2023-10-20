@@ -2,7 +2,9 @@ This is a design document for an Android app 'I'm pine thank you'
 
 # Document History
 
-+ Version 1.0 (Latest)
++ Version 1.0 
++ Version 1.1 
+++ Update User stories, User case, Class Diagram and Wireframe
 
 # System Design
 
