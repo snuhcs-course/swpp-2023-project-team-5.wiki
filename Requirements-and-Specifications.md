@@ -1,5 +1,7 @@
 ## Document History
-Version 1.0 (Latest)
+
++ Version 1.0
++ Version 1.1 : Update User stories, User case, Class Diagram and Wireframe (Latest)
 
 
 ## Service Name
@@ -260,5 +262,4 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
     - The app should be compatible with the latest three versions of Android OS to accommodate a majority of users while considering the    rapid updates of mobile OS.
 
 ## Wireframe
-
-<img width="465" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/8be77df7-db59-4be8-90d8-5912cc8ef184">
+<img width="468" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/00a27408-3f16-4572-884c-fa4bef0f3778">
