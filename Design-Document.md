@@ -316,7 +316,8 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 
 **Adding it all up**
 
-<img width="465" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/6ff8a48e-7900-400f-8ca9-b77cf710df11">
+<img width="468" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/3184cdbb-c7c1-4919-803f-d1537bd8152a">
+
 
 # Testing Plan
 
