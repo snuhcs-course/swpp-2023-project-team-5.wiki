@@ -5,7 +5,6 @@
 + Version 1.1  (Latest)
    * Update user case
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
-   * Revise the current class diagram to enhance its logical structure and improve visual clarity.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 
 
