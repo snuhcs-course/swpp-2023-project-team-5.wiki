@@ -2,7 +2,11 @@
 
 + Version 1.0
 
-+ Version 1.1 : Update User stories, User case, Class Diagram and Wireframe (Latest)
++ Version 1.1  (Latest)
+   * Update user case
+   * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
+   * Revise the current class diagram to enhance its logical structure and improve visual clarity.
+   * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 
 
 ## Service Name
@@ -48,7 +52,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 |-----------------------------|--------------------|--------|---------|
 | Avatar Customization        | o                  | x      | o       |
 | Daily Pineapple Diaries     | o                  | x      | o       |
-| Predictive Disease Modeling | o                  | x      | x       |
+| **Predictive Disease Modeling**| o              | x      | x       |
 | Social Component            | o                  | o      | x       |
 | Push Notifications          | o                  | o      | o       |
 | Weather Integration         | o                  | o      | o       |
@@ -102,7 +106,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
    - 3a. Selected modification cannot be saved/applied - User is notified and asked to try a different modification.
 
-** Variations:**
+**Variations:**
 
    - 3b. User decides to cancel modifications - No changes are saved, and user remains on Home Screen.
 
@@ -173,94 +177,86 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 ## User Stories
 
-### 1. Login & Onboarding
-
+### 1. Login, Sign-up, and Onboarding Tutorial
 **User Story:**
 
-- As a new user, I want to sign up and log in, so that I can have personalized access to the app.
+As a new user, I want to sign up, log in, and be guided through a tutorial so I can understand how to use the app and have personalized access.
 
 **Acceptance Criteria:**
 
-- Given I have entered valid sign-up information, When I attempt to create a new account, Then my account is created, and I am logged into the app.
+- Given I am on the sign-up page, when I input my email and it's already registered, then I receive an error message indicating the email is taken.
+- Given I have entered valid sign-up information, when I attempt to create a new account, then I receive a confirmation email to verify my account.
+- Given it's my first time logging in, when I access the app, then the tutorial starts automatically and offers a skip option.
+- Given I've finished or skipped the tutorial, when I revisit the app, then I won't be shown the tutorial again.
 
+### 2. Customizing Avatar and Farm from Home Screen
 **User Story:**
 
-- As a new user, I want to go through a tutorial after logging in for the first time, so that I can understand how to use the app to grow my pineapple.
+- As a user, I want to view and customize my pineapple avatar and farm from the home screen to create a personalized environment.
 
 **Acceptance Criteria:**
 
-- Given it is my first time logging in, When I access the app, Then I am presented with a tutorial explaining key features.
+- Given I am on the home screen, when I tap the avatar, then I see a range of customization options including color, size, and accessories.
+- Given I've made changes to my avatar, when I click save, then I see a confirmation message and my modifications are saved permanently.
+- Given I tap the farm customization button, when I choose new farm elements, then my choices replace the current elements immediately.
 
-### 2. Home Screen & Avatar Customization
-
+### 3. Diary Entries with Automated and Manual Weather Data
 **User Story:**
 
-- As a user, I want to see and customize my pineapple avatar and farm, so that I can create a personalized and engaging environment.
+- As a user, I want the app to auto-fetch the current weather for new diary entries, but also have the flexibility to manually input or edit the data for accuracy.
 
 **Acceptance Criteria:**
 
-- Given I am on the home screen, When I tap the edit button, Then I can modify elements of my avatar and farm.
+- Given the app cannot fetch the current weather, when I access the diary entry screen, then I receive an error message and am given the option to enter the weather data manually.
+- Given I've entered the weather data manually, when I save the entry, then my manually entered data is stored with the entry.
+- Given I am reviewing past diary entries, when I tap on an entry, then I can view both the auto-fetched and manually entered weather data.
 
-### 3. Pineapple Diary with Automated and Manual Weather Data Entry
-
+###4. Accessing the Pineapple Disease Prediction Model
 **User Story:**
 
-- As a user, I want the app to automatically fetch and populate the current weather data when I'm writing a new diary entry, so that I can log environmental conditions effortlessly.
+- As a user, I want a prediction model to understand and counteract potential diseases affecting my pineapple.
 
 **Acceptance Criteria:**
 
-- Given I am creating a new diary entry, When I access the entry screen, Then the weather data fields are automatically filled with the current local weather data.
+- Given I'm about to use the prediction model, when I haven't entered all necessary data, then I receive an error message prompting me to provide the missing information.
+- Given I receive a disease likelihood result, when the risk is above a certain threshold, then I am provided with links to articles or tips on treating or preventing that disease.
 
+###5. Adding and Interacting with Friends
 **User Story:**
 
-- As a user, I want to be able to manually input or edit the environmental data, so that I can ensure accuracy and personalization of the data.
+- As a user, I want to connect with friends, see their farms, and engage with their entries to share our pineapple cultivation experiences.
 
 **Acceptance Criteria:**
 
-- Given I am in the diary entry screen with auto-filled weather data, When I choose to edit the environmental data, Then I can modify the values before saving the entry.
+- Given I've sent a friend request, when the request is pending, then I can see the status as "Awaiting Confirmation".
+- Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
+- Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
 
-### 4. Prediction Model
-
+###6. Receiving Relevant Push Notifications
 **User Story:**
 
-- As a user, I want to access a prediction model for pineapple diseases, so that I can understand and potentially mitigate risks to my pineapple's health.
+- As a user, I want to get pertinent push notifications to stay updated and engaged with the app's activities.
+Acceptance Criteria:
 
-**Acceptance Criteria:**
-
-- Given I have entered all necessary input data for the model, When I submit the data, Then I receive an output indicating the likelihood of disease and any recommended preventive actions.
-
-### 5. Friends Feature & Interactivity
-
-**User Story:**
-
-- As a user, I want to add friends, view their farms, and interact with their entries, so that I can share and engage with their pineapple-growing experiences.
-
-**Acceptance Criteria:**
-
-- Given I have entered a friend's user ID, When I send a friend request, Then upon acceptance, we become connected, and I can view and interact with their content.
-
-### 6. Notifications
-
-**User Story:**
-
-- As a user, I want to receive relevant push notifications, so that I stay informed and engaged with timely activities in the app.
-
-**Acceptance Criteria:**
-
-- Given an event triggering a notification has occurred (e.g., friend request, watering reminder), When I am not actively using the app, Then I receive a push notification alerting me of the event.
+- Given I've received a push notification, when I click on it, then I am directed to the relevant section or event within the app.
+- Given I want to adjust my notification preferences, when I go to the settings, then I can select which events I want to be notified about and which ones I don't.
+- Given I've opted out of certain notifications, when the related event occurs, then I won't receive a push notification for it.
 
 ## Non-Functional Requirements
 
    1. **Usability:**
-    - The app should feature an intuitive, user-friendly interface to ensure it is accessible to users without a deep technical background or specialized knowledge in plant cultivation.
-    - Tutorials should be easy to understand, visually engaging, and provide clear, step-by-step instructions for users.
+    - The app should feature an intuitive, user-friendly interface to ensure it is accessible to users without a deep technical background or specialized knowledge in plant cultivation
+    - Tutorials should be easy to understand, visually engaging, and provide clear, step-by-step instructions for users
+
    2. **Performance:**
-    - The app should load within 3 seconds to provide a smooth user experience.
-    - The prediction model should return results in a reasonable time frame, let's say within 5 seconds, to keep users engaged.
+    - The app should load within 5 seconds to provide a smooth user experience
+    - The prediction model should return results in at leat 10 seconds
+
    3. **Scalability**
     - The app should support up to 10,000 concurrent users at launch, allowing room for initial growth without compromising performance. 
+   
    4. **Compatibility:**
-    - The app should be compatible with the latest three versions of Android OS to accommodate a majority of users while considering the    rapid updates of mobile OS.
+    - The app should be compatible with at least the latest three versions of Android OS to accommodate a majority of users while considering the rapid updates of mobile OS.
 
 ## Wireframe
 <img width="468" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/00a27408-3f16-4572-884c-fa4bef0f3778">
