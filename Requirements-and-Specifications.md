@@ -1,8 +1,8 @@
 ## Document History
 
-+ Version 1.0
++ [Version 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Requirements-and-Specifications/91236a9a4b69bfccb953218905b001addee6e916)
 
-+ Version 1.1  (Latest)
++ [Version 1.1](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Requirements-and-Specifications/2750578d929703f75d6d2f7202097893ab587e09)  (Latest)
    * Make use case more specific.
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
