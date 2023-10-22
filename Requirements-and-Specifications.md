@@ -3,7 +3,7 @@
 + Version 1.0
 
 + Version 1.1  (Latest)
-   * Update user case
+   * Make user case more specific.
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 
@@ -63,116 +63,103 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 ### Use Case 1: Registering and Logging into the App
 
 **Goal:**
-
 - User wants to create an account and log into the app to access personalized features.
 
 **Primary Actor:**
-
 - New User
 
 **Precondition:**
-
 - App is installed and opened.
 
 **Main Success Scenario:**
-
-   1. User selects the option to create an account or log in.
-   2. User provides necessary details and completes the registration/log-in process.
-   3. User is navigated to the Home Screen.
+   1. User launches the app and is presented with the welcome screen.
+   2. User selects the option to create a new account.
+   3. User provides their email, sets a password, and agrees to terms and conditions.
+   4. A confirmation email is sent to the provided email address.
+   5. User confirms the registration via the email link.
+   6. User returns to the app and logs in using the credentials.
+   7. User is navigated to the Home Screen.
 
 **Extensions:**
-
-- 1a. Login/Registration credentials are incorrect or invalid - User is prompted to try again or reset password.
+   1a. User tries to register with an email already in use - A message is displayed advising the user to log in or use a different email.
+   7a. Login credentials are incorrect - User is prompted to try again or reset the password.
 
 ### Use Case 2: Customizing Avatar and Farm on Home Screen
 
 **Goal:**
-
 - User desires to personalize the appearance of their avatar and farm.
 
 **Primary Actor:**
-
 - User
 
 **Main Success Scenario:**
-
    1. User navigates to the Home Screen.
-   2. User taps on the edit button.
-   3. User makes desired modifications to avatar and farm.
-   4. User saves modifications.
+   2. User taps on the "Edit Profile" button.
+   3. User selects "Customize Avatar" from the dropdown menu.
+   4. User chooses new attire, hairstyles, and colors for the avatar.
+   5. User then selects "Customize Farm" and adjusts the layout, structures, and crops.
+   6. User reviews the changes and taps "Save".
 
 **Extensions:**
-
-   - 3a. Selected modification cannot be saved/applied - User is notified and asked to try a different modification.
+   6a. A system error prevents saving - A message informs the user to try again later.
 
 **Variations:**
-
-   - 3b. User decides to cancel modifications - No changes are saved, and user remains on Home Screen.
+   6b. User taps "Cancel" - All modifications are discarded, and user remains on Home Screen.
 
 ### Use Case 3: Utilizing Pineapple Disease Prediction Model
 
 **Goal:**
-
 - User wishes to predict the likelihood of diseases affecting their pineapple.
 
 **Primary Actor:**
-
 -  User
 
 **Main Success Scenario:**
-
-   1. User navigates to the Prediction Model screen.
-   2. User inputs required data.
-   3. System provides output indicating disease likelihood and preventative measures.
+   1. User navigates to the "Disease Prediction" section.
+   2. User inputs details like soil type, water level, and recent weather conditions.
+   3. System processes the data and provides a detailed report indicating potential diseases, their likelihood, and recommended preventive actions.
 
 **Extensions:**
-- 2a. Input data is insufficient or incorrect - User is prompted to review and correct data.
+   2a. User provides inconsistent or conflicting data - A message prompts them to review their inputs.
 
 ### Use Case 4: Adding, Viewing, and Interacting with Friends
 
 **Goal:**
-
 - User desires to connect with friends, view their farms, and interact with their content.
 
 **Primary Actor:**
-
 - User
 
 **Main Success Scenario:**
-
-   1. User navigates to the Friends screen.
-   2. User adds friends via user ID and interacts with their content.
+   1. User navigates to the "Friends" tab.
+   2. User taps "Add Friend" and inputs their friend's unique user ID.
+   3. A friend request is sent. Once accepted, the friend's farm and posts appear in the user's feed.
+   4. User views and interacts (likes, comments) with their friend's content.
 
 **Extensions:**
-
-- 2a. Friend cannot be found/added - User is notified and suggested to verify user ID.
+   2a. The provided user ID is invalid or nonexistent - A message informs the user to verify the user ID.
 
 **Variations:**
-
-- 2b. User decides to remove a friend - Friend is removed from the friend list.
+   4b. User chooses to unfollow a friend - Friend's content no longer appears in the user's feed.
 
 ### Use Case 5: Receiving and Interacting with Notifications
 
 **Goal:**
-
 - User wants to receive relevant push notifications and react appropriately.
 
 **Primary Actor:**
-
 - User
 
 **Main Success Scenario:**
-
-   1. User receives a push notification.
-   2. User taps on notification and is redirected to the relevant screen/feature in the app.
+   1. A friend interacts with the user's post or a task in the app is due.
+   2. User receives a notification with a brief description of the event.
+   3. User taps on the notification and is taken to the relevant section or feature in the app.
 
 **Extensions:**
-
-- 2a. Notification cannot redirect user due to an error - User is informed about the error and asked to navigate manually.
+   3a. Due to a system glitch, tapping the notification doesn't redirect the user - A message suggests navigating manually.
 
 **Variations:**
-
-- 2b. User decides to disable specific notifications - User will no longer receive this type of notification.
+   3b. User navigates to "Settings" and opts out of certain notification types.
 
 ## User Stories
 
