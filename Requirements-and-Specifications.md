@@ -3,7 +3,7 @@
 + Version 1.0
 
 + Version 1.1  (Latest)
-   * Make user case more specific.
+   * Make use case more specific.
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 
