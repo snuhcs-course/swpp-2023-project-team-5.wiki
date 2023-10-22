@@ -15,6 +15,8 @@ This is a design document for an Android app 'I'm pine thank you'
 
 
 ## Class Diagram
+![imPine_class](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/eaa8cdf0-8333-4dfc-903b-ad597cbff3af)
+
 
 ### Android/ Java Frontend
 
