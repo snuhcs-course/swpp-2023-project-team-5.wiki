@@ -51,7 +51,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 |-----------------------------|--------------------|--------|---------|
 | Avatar Customization        | o                  | x      | o       |
 | Daily Pineapple Diaries     | o                  | x      | o       |
-| **Predictive Disease Modeling**| o              | x      | x       |
+| **Predictive Disease Modeling** | o              | x      | x       |
 | Social Component            | o                  | o      | x       |
 | Push Notifications          | o                  | o      | o       |
 | Weather Integration         | o                  | o      | o       |
