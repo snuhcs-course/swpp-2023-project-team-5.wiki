@@ -3,8 +3,11 @@ This is a design document for an Android app 'I'm pine thank you'
 # Document History
 
 + Version 1.0 
-+ Version 1.1 : Update User stories, User case, Class Diagram and Wireframe (Latest)
-
++ Version 1.1  (Latest)
+   * Update user story in acceptance test so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
+   * Revise the current class diagram to enhance its logical structure and improve visual clarity.
+   * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
+   * Minor changes in machine learing model and testing strategy
 # System Design
 
 ## System Architecture
@@ -127,7 +130,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
    3. **Stationarity**
       - Employing differencing methods to make data stationary for training.
    4. **Data Augmenting Methods**
-      - Implementing data augmenting methods to increase the amount of training data.
+      - Implementing data augmenting methods to increase the amount of training data and thus increase the accuracy of our prediction model.
    5. **Prediction Model**
       - Building prediction models by splitting data into train and test sets.
       - Utilizing the VAR model, VARIMA model, and LSTM for predictions.
