@@ -8,10 +8,14 @@ This is a design document for an Android app 'I'm pine thank you'
    * Revise the current class diagram to enhance its logical structure and improve visual clarity.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
    * Minor changes in machine learing model and testing strategy
++ Version 1.2
+   * Edit system architecture with a newly adapated architecture ( Firebase for Authserver and model serve from the client )
+
 # System Design
 
 ## System Architecture
-![Service Architecture drawio](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/2f1e42c3-a253-4122-b17d-557782230533)
+![Service Architecture drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/e71d766e-9605-45c8-8945-3c3281129cba)
+
 
 
 ## Class Diagram
