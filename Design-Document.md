@@ -10,8 +10,8 @@ This is a design document for an Android app 'I'm pine thank you'
    * Minor changes in machine learning model and testing strategy
 + Version 1.2 (Latest)
    * Edit system architecture with a newly adapted architecture ( Firebase for Authserver and model serve from the client )
-   * Include details on prediction model testing (error metrics used, performance test)
-   
+   * Include details on prediction model testing (error metrics used, performance testing)
+   * Slightly revised the testing framework
 
 
 
