@@ -445,11 +445,10 @@ Acceptance Criteria:
 **Unit Testing:** 
 
 - JUnit for individual unit testing
+
 **Integration Testing:**
 
 - Espresso for UI testing
-
-_**Note: Frameworks could change and will be noted on wiki when that's the case**_
 
 
 ### Coverage Goals:
