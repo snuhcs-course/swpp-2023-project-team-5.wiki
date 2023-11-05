@@ -143,7 +143,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
       - Implementing data augmenting methods to increase the amount of training data and thus increase the accuracy of our prediction model.
    5. **Prediction Model**
       - Building prediction models by splitting data into train and test sets.
-      - Utilizing the VAR model, VARIMA model, and LSTM for predictions.
+      - Utilizing the VAR mode and VARIMA model for predictions.
    6. **Model Accuracy Assessment**
       - Evaluating the accuracy of the prediction model through error metrics.
       - Checking for overfitting.
@@ -403,6 +403,40 @@ Acceptance Criteria:
 - Given I want to adjust my notification preferences, when I go to the settings, then I can select which events I want to be notified about and which ones I don't.
 - Given I've opted out of certain notifications, when the related event occurs, then I won't receive a push notification for it.
 
+## Prediction Model Testing
+
+### Test Environment Setup:
+- Isolate the test environment with all necessary libraries for VAR and VARIMA model execution.
+
+### Data Preparation:
+- Clean the dataset to handle missing values and outliers.
+
+### Testing Phases:
+
+**Phase 1: Model Validation**
+- Implement k-fold cross-validation and record error estimates.
+
+**Phase 2: Accuracy Testing**
+- Compare model predictions with actual historical outcomes using SMAPE (Symmetric Mean Absolute Percentage Error) and RMSE (Root Mean Square Error) metrics.
+
+  - **SMAPE** is an accuracy measure based on percentage errors. It is defined as the average of the absolute differences between the predicted and actual values, divided by the average of the actual values, giving a percentage that describes the error size relative to the actual value. This metric is useful for comparative forecasting as it is scale-independent.
+
+  - **RMSE** measures the square root of the average of the squares of the errors. This metric emphasizes larger errors and is useful when large errors are particularly undesirable.
+
+**Phase 3: Performance Testing**
+- Analyze time series for stationarity and perform model fitting.
+- Conduct residual analysis to ensure residuals resemble white noise.
+
+**Phase 4: Scenario Testing**
+- Test models under varied weather scenarios to evaluate forecast reliability.
+
+**Phase 5: Robustness Testing**
+- Perform sensitivity analysis to assess model response to input variations.
+- Apply stress testing by evaluating model performance with large data volumes.
+
+**Phase 6: Model Comparisons**
+- Compare the performance with 5 variables against 6 variables using the predetermined error metrics.
+
 
 ## Unit Testing & Integration Testing
 
@@ -410,11 +444,10 @@ Acceptance Criteria:
 
 **Unit Testing:** 
 
-- JUnit (for Android/Java frontend) and pytest (for Django backend)
-
+- JUnit for individual unit testing
 **Integration Testing:**
 
-- Espresso (for Android) and Django Test Client (for backend)
+- Espresso for UI testing
 
 _**Note: Frameworks could change and will be noted on wiki when that's the case**_
 
