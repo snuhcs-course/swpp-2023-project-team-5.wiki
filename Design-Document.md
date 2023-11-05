@@ -336,9 +336,9 @@ If the user clicks on the “Save” button, the new diary is added to the Pinea
 
 Starting from Iteration 3, our testing plan will ensure the robustness and reliability of the "I'm Pine Thank You" app. Below are the detailed strategies for unit, integration, and acceptance testing:
 
-##Acceptance testing:
+## Acceptance testing:
 
-###1. Login, Sign-up, and Onboarding Tutorial
+### 1. Login, Sign-up, and Onboarding Tutorial
 **User Story:**
 
 As a new user, I want to sign up, log in, and be guided through a tutorial so I can understand how to use the app and have personalized access.
@@ -350,7 +350,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given it's my first time logging in, when I access the app, then the tutorial starts automatically and offers a skip option.
 - Given I've finished or skipped the tutorial, when I revisit the app, then I won't be shown the tutorial again.
 
-###2. Customizing Avatar and Farm from Home Screen
+### 2. Customizing Avatar and Farm from Home Screen
 **User Story:**
 
 - As a user, I want to view and customize my pineapple avatar and farm from the home screen to create a personalized environment.
@@ -361,7 +361,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given I've made changes to my avatar, when I click save, then I see a confirmation message and my modifications are saved permanently.
 - Given I tap the farm customization button, when I choose new farm elements, then my choices replace the current elements immediately.
 
-###3. Diary Entries with Automated and Manual Weather Data
+### 3. Diary Entries with Automated and Manual Weather Data
 **User Story:**
 
 - As a user, I want the app to auto-fetch the current weather for new diary entries, but also have the flexibility to manually input or edit the data for accuracy.
@@ -372,7 +372,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given I've entered the weather data manually, when I save the entry, then my manually entered data is stored with the entry.
 - Given I am reviewing past diary entries, when I tap on an entry, then I can view both the auto-fetched and manually entered weather data.
 
-###4. Accessing the Pineapple Disease Prediction Model
+### 4. Accessing the Pineapple Disease Prediction Model
 **User Story:**
 
 - As a user, I want a prediction model to understand and counteract potential diseases affecting my pineapple.
@@ -382,7 +382,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given I'm about to use the prediction model, when I haven't entered all necessary data, then I receive an error message prompting me to provide the missing information.
 - Given I receive a disease likelihood result, when the risk is above a certain threshold, then I am provided with links to articles or tips on treating or preventing that disease.
 
-###5. Adding and Interacting with Friends
+### 5. Adding and Interacting with Friends
 **User Story:**
 
 - As a user, I want to connect with friends, see their farms, and engage with their entries to share our pineapple cultivation experiences.
@@ -393,7 +393,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
 - Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
 
-###6. Receiving Relevant Push Notifications
+### 6. Receiving Relevant Push Notifications
 **User Story:**
 
 - As a user, I want to get pertinent push notifications to stay updated and engaged with the app's activities.
