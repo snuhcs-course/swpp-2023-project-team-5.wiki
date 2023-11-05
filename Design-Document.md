@@ -3,12 +3,12 @@ This is a design document for an Android app 'I'm pine thank you'
 # Document History
 
 + [Version 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Design-Document/8ddfbc51a6193516f68f019e7b318a6b67e0cf40) 
-+ [Version 1.1](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Design-Document/0ab89afae8721bbba098c99c8463cfbdfa520ed7)  (Latest)
++ [Version 1.1](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Design-Document/0ab89afae8721bbba098c99c8463cfbdfa520ed7)  
    * Update user story in acceptance test so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Revise the current class diagram to enhance its logical structure and improve visual clarity.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
    * Minor changes in machine learning model and testing strategy
-+ Version 1.2
++ Version 1.2 (Latest)
    * Edit system architecture with a newly adapted architecture ( Firebase for Authserver and model serve from the client )
    * Include details on prediction model testing (error metrics used, performance test)
    
