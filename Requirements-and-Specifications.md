@@ -7,6 +7,9 @@
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 
++ Version 1.2
+   * Slightly edited the format of this document
+
 
 ## Service Name
 
