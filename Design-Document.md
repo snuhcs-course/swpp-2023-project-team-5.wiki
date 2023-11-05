@@ -434,6 +434,3 @@ _**Note: Frameworks could change and will be noted on wiki when that's the case*
 **Integration Testing:** Done by Project Manager
 
 - Ensure that the different modules/parts of the application work together
-
-
-**Specific Testing strategy to be dicussed in Iteration 3 kickoff meeting.**
