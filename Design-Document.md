@@ -169,7 +169,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 | `/api/plant/{plant_id}`            | GET         | Get a plant by ID               |                                                 | 200 OK<br>404 Not Found            | Plant object              |
 | `/api/plant`                       | POST        | Create a new plant              | Plant data (JSON)                               | 201 Created<br>400 Bad Request     | Created plant object      |
 | `/api/plant`                       | PUT         | Update a plant                  | plant_id <br> Plant data (JSON)                               | 200 OK<br>404 Not Found            | Updated plant object      |
-| `/api/plant`                       | DELETE      | Delete a plant                  | Plant ID                                        | 204 No Content<br>404 Not Found    | N/A                       |
+| `/api/plant`                       | DELETE      | Delete a plant                  | plant_id                                        | 204 No Content<br>404 Not Found    | N/A                       |
 
 
 ### Post Group
