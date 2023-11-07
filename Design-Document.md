@@ -155,22 +155,21 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 
 | Endpoint           | HTTP Method | Description         | Request Parameters   | Response Status Codes               | Response Body         |
 |--------------------|-------------|---------------------|----------------------|-------------------------------------|-----------------------|
-| `/api/users`       | GET         | Get a list of users |                      | 200 OK<br>404 Not Found             | List of users         |
-| `/api/users/{id}`  | GET         | Get a user by ID    | ID                   | 200 OK<br>404 Not Found             | User object           |
-| `/api/users`       | POST        | Create a new user   | User data (JSON)     | 201 Created<br>400 Bad Request      | Created user object   |
-| `/api/users`       | PUT         | Update a user       | ID, User data (JSON) | 200 OK<br>404 Not Found             | Updated user object   |
-| `/api/users`       | DELETE      | Delete a user       | ID                   | 204 No Content<br>404 Not Found     | N/A                   |
+| `/api/user/signin`| POST        | Signin              | id, name, email      | 201 Created<br>400 Bad Request      | User object           |
+| `/api/user/{id}`  | GET         | Get a user by ID    |                      | 200 OK<br>400 Bad Request           | User object           |
+| `/api/user`       | PUT         | Update a user       |                      | 200 OK<br>400 Bad Request           | Updated user object   |
+| `/api/user`       | DELETE      | Delete a user       |                      | 204 No Content<br>404 Not Found     | N/A                   |
 
 
 ### Plant Group
 
 | Endpoint                            | HTTP Method | Description                     | Request Parameters                              | Response Status Codes              | Response Body             |
 |-------------------------------------|-------------|---------------------------------|-------------------------------------------------|------------------------------------|---------------------------|
-| `/api/plants/user/{user_id}`        | GET         | Get a list of user's plants     | User ID                                         | 200 OK<br>404 Not Found            | List of plant objects     |
-| `/api/plants/{plant_id}`            | GET         | Get a plant by ID               | Plant ID                                        | 200 OK<br>404 Not Found            | Plant object              |
-| `/api/plants`                       | POST        | Create a new plant              | User ID (in request body)<br> Plant data (JSON) | 201 Created<br>400 Bad Request     | Created plant object      |
-| `/api/plants`                       | PUT         | Update a plant                  | Plant ID<br> Plant data (JSON)                  | 200 OK<br>404 Not Found            | Updated plant object      |
-| `/api/plants`                       | DELETE      | Delete a plant                  | Plant ID                                        | 204 No Content<br>404 Not Found    | N/A                       |
+| `/api/plant/user/{user_id}`        | GET         | Get a list of user's plants     |                                                 | 200 OK<br>404 Not Found            | List of plant objects     |
+| `/api/plant/{plant_id}`            | GET         | Get a plant by ID               |                                                 | 200 OK<br>404 Not Found            | Plant object              |
+| `/api/plant`                       | POST        | Create a new plant              | Plant data (JSON)                               | 201 Created<br>400 Bad Request     | Created plant object      |
+| `/api/plant`                       | PUT         | Update a plant                  | plant_id <br> Plant data (JSON)                               | 200 OK<br>404 Not Found            | Updated plant object      |
+| `/api/plant`                       | DELETE      | Delete a plant                  | Plant ID                                        | 204 No Content<br>404 Not Found    | N/A                       |
 
 
 ### Post Group
