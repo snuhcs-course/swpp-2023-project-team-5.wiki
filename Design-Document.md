@@ -8,10 +8,12 @@ This is a design document for an Android app 'I'm pine thank you'
    * Revise the current class diagram to enhance its logical structure and improve visual clarity.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
    * Minor changes in machine learning model and testing strategy
-+ Version 1.2 (Latest)
-   * Edit system architecture with a newly adapted architecture ( Firebase for Authserver and model serve from the client )
++ Version 1.2
+   * Edit system architecture with a newly adapted architecture (Firebase for Authserver and model serve from the client )
    * Include details on prediction model testing (error metrics used, performance testing)
    * Slightly revised the testing framework
++ Version 1.3 (Latest)
+   * Revised user stories
 
 
 
