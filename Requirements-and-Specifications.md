@@ -226,7 +226,7 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 - Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
 - Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
 
-###6. Receiving Relevant Push Notifications
+### 6. Receiving Relevant Push Notifications
 
 **User Story:**
 
