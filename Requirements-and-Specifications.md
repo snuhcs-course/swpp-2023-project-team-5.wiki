@@ -1,15 +1,14 @@
 ## Document History
 
 + [Version 1.0](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Requirements-and-Specifications/91236a9a4b69bfccb953218905b001addee6e916)
-
-+ [Version 1.1](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Requirements-and-Specifications/2750578d929703f75d6d2f7202097893ab587e09)  (Latest)
++ [Version 1.1](https://github.com/snuhcs-course/swpp-2023-project-team-5/wiki/Requirements-and-Specifications/2750578d929703f75d6d2f7202097893ab587e09)
    * Make use case more specific.
    * Update user story so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
-
 + Version 1.2
    * Slightly edited the format of this document
-
++ Version 1.3 (Latest)
+   * Revised user stories
 
 ## Service Name
 
@@ -165,77 +164,68 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
    3b. User navigates to "Settings" and opts out of certain notification types.
 
 ## User Stories
-
 ### 1. Login, Sign-up, and Onboarding Tutorial
 
 **User Story:**
 
-As a new user, I want to sign up, log in, and be guided through a tutorial so I can understand how to use the app and have personalized access.
+As a new user, I want to sign up, log in, and be guided through a tutorial so I can understand how to grow pineapples and make an account of my pineapple plant.
 
-**Acceptance Criteria:**
+**Acceptance Criteria**
 
-- Given I am on the sign-up page, when I input my email and it's already registered, then I receive an error message indicating the email is taken.
-- Given I have entered valid sign-up information, when I attempt to create a new account, then I receive a confirmation email to verify my account.
-- Given it's my first time logging in, when I access the app, then the tutorial starts automatically and offers a skip option.
-- Given I've finished or skipped the tutorial, when I revisit the app, then I won't be shown the tutorial again.
+1.	Given I am on the sign-up page, I must be required to input all the fields: username, email (in the correct format), password, and password confirmation.
+2.	Given I am on the sign-up page, when I input an email that is already registered, I should receive an error message indicating that the email is already taken.
+3.	Given I am on the sign-up page, I should ensure that the passwords I enter are longer than 6 characters and that the password and confirmation match.
+4.	Given I am on the login page, I must be required to input all the fields: username, email, password and password confirmation.
 
-### 2. Customizing Avatar and Farm from Home Screen
-
+### 2. Tutorial and Home Page
 **User Story:**
 
-- As a user, I want to view and customize my pineapple avatar and farm from the home screen to create a personalized environment.
+As a user, I want to have a seamless onboarding experience when I first sign up for the app, which includes a tutorial and a personalized pineapple plant profile. Additionally, I want to be able to choose an avatar for a fun and personalized touch.
 
 **Acceptance Criteria:**
+1.	Given it's my first time logging in after signing up, when I access the app, I should be directed to the tutorial page, which provides a brief summary of how to grow pineapples.
+2.	Given it's my first time logging in after signing up, after completing the tutorial, I should be prompted to input pineapple data to create a new pineapple plant.
+3.	Given it's my first time logging in after signing up, I should be required to choose among 5 different avatars for a cute and personal experience.
+4.	Given it's my first time logging in after signing up, on the "make plant page," I should be required to input plant name, plant height, and a picture of my plant to create my own pineapple plant.
+5.	Given I revisit the app, I shouldn't be shown the tutorial again and go right to Home page.
+6.	Given I am at home page, I should be able to see information about my pineapple and its picture and avatar.
 
-- Given I am on the home screen, when I tap the avatar, then I see a range of customization options including color, size, and accessories.
-- Given I've made changes to my avatar, when I click save, then I see a confirmation message and my modifications are saved permanently.
-- Given I tap the farm customization button, when I choose new farm elements, then my choices replace the current elements immediately.
-
-### 3. Diary Entries with Automated and Manual Weather Data
-
+### 3. Diary Entries
 **User Story:**
 
-- As a user, I want the app to auto-fetch the current weather for new diary entries, but also have the flexibility to manually input or edit the data for accuracy.
+As a user, I want to have the ability to create, read, update, and delete diary entries with various features for enhanced functionality and privacy control.
 
 **Acceptance Criteria:**
 
-- Given the app cannot fetch the current weather, when I access the diary entry screen, then I receive an error message and am given the option to enter the weather data manually.
-- Given I've entered the weather data manually, when I save the entry, then my manually entered data is stored with the entry.
-- Given I am reviewing past diary entries, when I tap on an entry, then I can view both the auto-fetched and manually entered weather data.
+1.	Given I am using the app, I should be able to create new diary entries.
+2.	Given I am reviewing my diary entries, I should have the ability to update and edit existing entries.
+3.	Given I am reviewing my diary entries, I should be able to delete entries I no longer wish to keep.
+4.	Given I am creating a new diary entry, I should be prompted to fill in all required fields, ensuring that no fields are left empty.
+5.	Given I am creating a new diary entry, I should have the option to attach photos to my entry, providing a visual element to my diary.
+6.	Given I am creating a new diary entry, I should have the ability to choose a category that represents the topic or theme of my diary.
+7.	Given I am creating a new diary entry, I should be able to select whether the diary entry is private or public. Private entries should not be visible to friends or other users unless specified otherwise.
 
 ### 4. Accessing the Pineapple Disease Prediction Model
-
 **User Story:**
 
-- As a user, I want a prediction model to understand and counteract potential diseases affecting my pineapple.
+As a user, I want a prediction model to understand and counteract the fruitlet core rot (fcr) diseases affecting my pineapple.
 
 **Acceptance Criteria:**
 
-- Given I'm about to use the prediction model, when I haven't entered all necessary data, then I receive an error message prompting me to provide the missing information.
-- Given I receive a disease likelihood result, when the risk is above a certain threshold, then I am provided with links to articles or tips on treating or preventing that disease.
+1. Given I'm about to use the prediction model, when I haven't entered all necessary data, then the missing information is fetched from the current weather data by default.
+2. Given I receive a disease likelihood result, when the risk is above a certain threshold, then I am provided with tips on treating or preventing that disease.
 
+ 
 ### 5. Adding and Interacting with Friends
-
 **User Story:**
 
-- As a user, I want to connect with friends, see their farms, and engage with their entries to share our pineapple cultivation experiences.
+As a user, I want to connect with friends, see their pineapples, and engage with their diaries to share our pineapple cultivation experiences.
 
 **Acceptance Criteria:**
 
-- Given I've sent a friend request, when the request is pending, then I can see the status as "Awaiting Confirmation".
-- Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
-- Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
-
-### 6. Receiving Relevant Push Notifications
-
-**User Story:**
-
-- As a user, I want to get pertinent push notifications to stay updated and engaged with the app's activities.
-Acceptance Criteria:
-
-- Given I've received a push notification, when I click on it, then I am directed to the relevant section or event within the app.
-- Given I want to adjust my notification preferences, when I go to the settings, then I can select which events I want to be notified about and which ones I don't.
-- Given I've opted out of certain notifications, when the related event occurs, then I won't receive a push notification for it.
+1. Given I've sent a friend request, when the request is pending, then I can see the status as "Awaiting Confirmation".
+2. Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
+3. Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
 
 ## Non-Functional Requirements
 
