@@ -222,7 +222,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - A few pages to introduce new users to the app's features.
 
 ### Home
-<img src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0f4e78af-9f12-45eb-aac4-b6fa108b48fd" alt="HomeNew" width="800"/>
+![HomeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/090566c4-9051-436f-b5dd-3bbabfef91bc)
 
 **1. Home/Main Page**
 
