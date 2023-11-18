@@ -9,12 +9,12 @@ This is a design document for an Android app 'I'm pine thank you'
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
    * Minor changes in machine learning model and testing strategy
 + Version 1.2
-   * Edit system architecture with a newly adapted architecture (Firebase for Authserver and model serve from the client )
-   * Include details on prediction model testing (error metrics used, performance testing)
-   * Slightly revised the testing framework
+   * Edit system architecture with a newly adapted architecture (Firebase for Authserver and model serve from the client).
+   * Include details on prediction model testing (error metrics used, performance testing).
+   * Slightly revised the testing framework.
 + Version 1.3 (Latest)
-   * Revised user stories
-   * Add details about our prediction model and our testing methods for the model
+   * Revised user stories.
+   * Add details about our prediction model and our testing methods for the model.
 
 
 
@@ -204,14 +204,14 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 # Frontend Design
 
 ### Log in/Sign up
-<img width="1184" alt="login" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0dba8961-7697-440e-8b84-0533fb317458">
+![loginNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/aeaa7b95-8f71-43eb-ae83-f2370a721276)
+
 
 **1. Log in Page**
 
 - Log in (for the registered user only).
 - If the user inputs the valid “id”, “password’ and clicks on “Login” button, the user is redirected to the home page.
 - For new users, clicking on the “Create Account” button will redirect them to the Sign Up Page.
-
 **2. Sign up Page**
 
 - Sign up.
@@ -222,116 +222,81 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - A few pages to introduce new users to the app's features.
 
 ### Home
-
-<img width="1096" alt="home" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/c8be2493-75a5-4db9-bf49-eb8977c4bf19">
+![HomeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0f4e78af-9f12-45eb-aac4-b6fa108b48fd)
 
 **1. Home/Main Page**
 
-- Manage pineapple avatar, farm view, user information, settings, and editing
-- If the user clicks on the edit icon, the user can customize Avatar/Farm on Edit Avatar/Farm Page.
-- If the user clicks on the settings icon, the user can view/edit the settings. 
-- If the user clicks on the Pineapple image icon, the user is redirected to the Pineapple Diary List Page, and can write a new diary, view the existing diary list, view/edit the selected diary.
+- Manage pineapple avatar, farm view, user information, settings, and editing.
+- If the user clicks on the edit icon, the user can edit pineapple details.
+- If the user clicks on the "Diary" icon(pineapple icon), the user is redirected to the Pineapple Diary Page, and can write a new diary, view the existing diary list, view/edit the selected diary.
 - If the user clicks on the “Prediction Model” icon, the user can input necessary data to predict pineapple disease and view prediction results & recommendations.
-- If the user clicks on the “Friends” icon, the user can view the friend list, search for new friends and send friend requests, view the friend home page and his/her diaries.
-- If the user clicks on the “Notification” icon, the user can view the incoming notifications. 
-- If the user clicks on the “User Profile” icon, the user can view/edit personal profile.  
+- If the user clicks on the “Friends” icon, the user can view the friend list, search for new friends and send friend requests, view the friend home page and their diaries.
 
-**2. Edit Avatar/Farm Page**
+**2. Edit Page**
 
-- The user can edit/customize Avatar/Farm information by clicking on the “Edit” icons, respectively. Clicking on the “Edit” icon redirects users to Edit Avatar/Farm Page.
-
-**3. Edit Avatar, Edit Farm Page**
- 
-- The user can choose from different Avatar/Farm icons, clicking on the “Save” button will reflect the changes.
+- The user can edit pineapple details.
 
 ### Pineapple Diaries
-
-<img width="858" alt="diary" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/7dfd402f-cf7a-4acb-b6fc-e38ccf589c83">
+![DiaryNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/d23dae01-09dc-4856-9070-788d6d8ffbf4)
 
 **1. New Diary Page**
 
-- The user can input title, date, category, weather(default value is used in case of no input) data and write a diary below. 
-If the user clicks on the “Save” button, the new diary is added to the Pineapple Diary List.
+- The user can input title, date, category etc to write a new diary. If the user clicks on the “Save” button, the new diary is added to the Pineapple Diary List.
 
 **2. Pineapple Diary List Page**
 
 - The user can view the existing Pineapple Diary List.
 - If the user clicks on the + icon, the user is redirected to the New Diary Page, and can write a new diary.
-- If the user clicks on one of the diaries in the list, the user is redirected to the Diary Detail page, and can view the clicked diary in detail. 
+- If the user clicks on one of the diaries in the list, the user is redirected to the Diary Detail page, and can view the clicked diary in detail.
 
 **3. Diary Detail page**
 
-- The user can view the previously clicked Pineapple Diary, including its title, date, category, weather. 
+- The user can view the previously clicked Pineapple Diary, including its title, date, category etc. 
 - Editing the information is enabled, and clicking on the “Save” button will reflect the changes.
 
 ### Prediction Model
-
-<img width="1083" alt="prediction model" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/720ed7f8-4964-4d5b-b070-5831b2d6e94d">
+![predictionNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/bc346526-4953-4955-b162-854caf58b10b)
 
 **1. Input Page**
 
-- The user can input temperature, humidity, rainfall, soil characteristics, wind, sunlight data to predict pineapple disease.
+- The user can input weather data to predict pineapple disease.
 - If the user clicks on the “Submit” button, the user is redirected to the Output Result Page, and can view prediction results & recommendations.
 
 **2. Output Result Page**
 
-- The user can view brief pineapple disease prediction results & recommendations based on the imputed data from the Input Page.
-- If the user clicks on the “More” button, the user can view more detailed information on prediction results & recommendations, respectively.
-
-**3. Prediction Result Details, Recommendation Details Page**
-
-- The user can view detailed information on prediction results & recommendations, respectively.
+- The user can view brief pineapple disease prediction results & tips based on the imputed data from the Input Page.
 
 ### Friends
-
-<img width="1066" alt="friend" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/d22f6dfb-f36c-4601-821b-aaf470833ca9">
+![friendNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/258adbc2-6363-4bb9-8012-a4dd6a077351)
 
 **1. Friend list Page**
 
 - The user can view the friend list. 
-- If the user clicks on one of the friends in the list, the user is redirected to the Friends Home and Diary Page and can view the friend’s pine farm and pine diary.
-- If the user clicks on “Add New Friend”, the user is redirected to Add/Search Friend Page and can search/add friends.
+- If the user clicks on one of the friends in the list, the user is redirected to the Friends Pineapple Page and can view the friend’s pineapple picture, avatar and and pine diaries.
+- If the user clicks on “Search” and searches friend, the user is redirected search/add friends and can add friends.
 
 **2.  Add/Search Friend Page**
 
 - The user can search with the username, and the relevant user list appears as the search result.
-- If the user clicks on one of the add friend icons, that user is added to the Friend list Page. 
+- If the user clicks on one of the add friend icons, and the friend accepts the request, that user is added to the Friend list Page. 
 
-**3. Friends Home and Diary Page**
+**3. Friends Pineapple Page**
 
-- The user can view the friend’s pine farm and pine diary list.
+- The user can view the friend’s pineapple details and diaries
 - If the user clicks on one of the friend’s diary lists, the user is redirected to the Friends Diary Detail Page and can view that diary in detail. 
 
-**4. Friends Diary Detail Page**
 
-- The user can view the previously clicked friend’s Pineapple Diary, including its title, date, category, weather. 
+### Fr
+![friendRequestNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/f17997c1-7dcd-4877-b509-05dcee2b3aa0)
+iends Request Page
 
-### Other Pages
-
-**Notification Page**
-
-<img width="209" alt="notification" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/87fd0826-0a2a-481b-b4ff-369242d7768f">
-
-- The user can view all the incoming notifications. 
-
-**App Settings Page**
-
-<img width="213" alt="setting" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/12f0bd16-aaf0-40f1-831f-8c8bf5e96bc4">
-
-- The user can view/edit app settings. 
-
-**User Profile Page**
-
-<img width="202" alt="userprofie" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/4491b5c9-b742-48cf-9bfc-9d92507d38c4">
-
-- The user can view User Image, User Name, User ID.
-- The user can edit User Image, User Name, User ID by clicking on the “Edit” icon, respectively.
+- Shows all the friend requests and the user can choose whether to accept or decline the request. Upon request, the friend is added to the user's friend list and upon decline, the request is deleted.
 
 # WireFrame
 
 **Adding it all up**
 
-<img width="468" alt="wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/3184cdbb-c7c1-4919-803f-d1537bd8152a">
+![wireFrameNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/580b2334-0777-4508-ba9e-30749a45e189)
 
 
 # Testing Plan
