@@ -77,6 +77,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 - App is installed and opened.
 
 **Main Success Scenario:**
+
    1. User launches the app and is presented with the welcome screen.
    2. User selects the option to create a new account.
    3. User signs up.
@@ -84,6 +85,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
    5. User is navigated to the Home Screen.
 
 **Extensions:**
+
    3a. User tries to register with an email already in use - A message is displayed advising the user to log in or use a different email. 
    4a. Login credentials are incorrect - Login fails
 
