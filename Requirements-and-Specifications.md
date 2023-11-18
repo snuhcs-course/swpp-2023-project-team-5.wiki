@@ -184,13 +184,16 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
   2a. User attempts to save an entry with incomplete fields - Prompted to complete all fields before saving. 
 
+
   3b. User faces issues with photo upload - Provides alternative text or skips photo attachment. 
+
 
   4c. Category selection is unclear or inappropriate - User is given guidance or more category options. 
 
 **Variations:**
 
   5a. User changes the privacy setting of an existing entry - Updated privacy settings are immediately applied. 
+
 
   7b. User edits an entry multiple times - All changes are tracked and saved accordingly.
 
