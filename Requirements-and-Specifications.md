@@ -87,6 +87,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 **Extensions:**
 
    3a. User tries to register with an email already in use - A message is displayed advising the user to log in or use a different email. 
+
    4a. Login credentials are incorrect - Login fails
 
 ### Use Case 2: Tutorial and Home Page
