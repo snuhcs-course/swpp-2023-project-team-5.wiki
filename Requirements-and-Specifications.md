@@ -10,6 +10,8 @@
    * Slightly edited the format of this document
 + **Version 1.3 (Latest)**
    * Revised user stories
+   * Modified use cases
+   * Modified wireframe
 
 ## Service Name
 
