@@ -204,7 +204,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 # Frontend Design
 
 ### Log in/Sign up
-![loginNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/aeaa7b95-8f71-43eb-ae83-f2370a721276)
+![loginnew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/904bf2d5-0d22-4f89-8f2a-1c7c10ed7fbe)
+
 
 
 **1. Log in Page**
@@ -221,8 +222,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 
 - A few pages to introduce new users to the app's features.
 
-### Home
-![HomeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/090566c4-9051-436f-b5dd-3bbabfef91bc)
+### H
+![homenew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/54e15761-fece-4ce1-a28b-0d4b48802e87)
 
 **1. Home/Main Page**
 
@@ -237,7 +238,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - The user can edit pineapple details.
 
 ### Pineapple Diaries
-![DiaryNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/d23dae01-09dc-4856-9070-788d6d8ffbf4)
+![diarynew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/7a6e0fea-6f9d-489a-a06e-191243279d09)
+
 
 **1. New Diary Page**
 
@@ -255,7 +257,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - Editing the information is enabled, and clicking on the “Save” button will reflect the changes.
 
 ### Prediction Model
-![predictionNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/bc346526-4953-4955-b162-854caf58b10b)
+![prenew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/c6b27017-d2a8-4c43-af1c-1ac2e5640fc5)
+
 
 **1. Input Page**
 
@@ -267,7 +270,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - The user can view brief pineapple disease prediction results & tips based on the imputed data from the Input Page.
 
 ### Friends
-![friendNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/258adbc2-6363-4bb9-8012-a4dd6a077351)
+![friendsnew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/6895e3cb-86ca-4f54-975a-8e4c465a182f)
+
 
 **1. Friend list Page**
 
