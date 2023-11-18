@@ -2,17 +2,17 @@ This is a design document for an Android app 'I'm pine thank you'
 
 # Document History
 
-+ Version 1.0
-+ Version 1.1
++ **Version 1.0**
++ **Version 1.1**
    * Update user story in acceptance test so that each feature has a singular, focused user story and that the accompanying acceptance criteria are detailed and specific.
    * Revise the current class diagram to enhance its logical structure and improve visual clarity.
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
    * Minor changes in machine learning model and testing strategy
-+ Version 1.2
++ **Version 1.2**
    * Edit system architecture with a newly adapted architecture (Firebase for Authserver and model serve from the client).
    * Include details on prediction model testing (error metrics used, performance testing).
    * Slightly revised the testing framework.
-+ Version 1.3 (Latest)
++ **Version 1.3 (Latest)**
    * Revised user stories.
    * Modified wireframe
    * Modified frontend UI design details to match our change in scope
