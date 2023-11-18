@@ -222,7 +222,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - A few pages to introduce new users to the app's features.
 
 ### Home
-![HomeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0f4e78af-9f12-45eb-aac4-b6fa108b48fd)
+<img src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0f4e78af-9f12-45eb-aac4-b6fa108b48fd" alt="HomeNew" width="800"/>
 
 **1. Home/Main Page**
 
@@ -286,9 +286,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - If the user clicks on one of the friend’s diary lists, the user is redirected to the Friends Diary Detail Page and can view that diary in detail. 
 
 
-### Fr
+### Friends Request Page
 ![friendRequestNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/f17997c1-7dcd-4877-b509-05dcee2b3aa0)
-iends Request Page
 
 - Shows all the friend requests and the user can choose whether to accept or decline the request. Upon request, the friend is added to the user's friend list and upon decline, the request is deleted.
 
