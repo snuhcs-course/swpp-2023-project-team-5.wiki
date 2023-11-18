@@ -96,6 +96,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 - User
 
 **Main Success Scenario:**
+
    1. User signs up and logs in for the first time.
    2. User is directed to the tutorial page with information on growing pineapples.
    3. After the tutorial, the user is prompted to enter details for a new pineapple plant.
@@ -105,11 +106,13 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
    7. On the Home page, the user can view information about their pineapple, its picture, and the chosen avatar. 
 
 **Extensions:**
+
    2a. Tutorial information is unclear - User seeks additional help or skips the tutorial. 
    3b. User skips entering pineapple plant details - A default plant profile is created. 
    4c. User does not select an avatar - A random avatar is assigned. 
 
 **Variations:**
+
    6b. User requests to revisit the tutorial - Tutorial is accessible from the settings menu.
 
 ### Use Case 3: Utilizing Pineapple Disease Prediction Model
@@ -121,11 +124,13 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 -  User
 
 **Main Success Scenario:**
+
    1. User navigates to the "Disease Prediction" section.
    2. User inputs weather details.
    3. System processes the data and provides the likelihood of pineapple getting FCR recommends preventive actions.
 
 **Extensions:**
+
    2a. User provides inconsistent or conflicting data - A message prompts them to review their inputs.
 
 ### Use Case 4: Adding, Viewing, and Interacting with Friends
@@ -137,15 +142,18 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 - User
 
 **Main Success Scenario:**
+
    1. User navigates to the "Friends" tab.
    2. User searches for a friend using their Username and sends a request.
    3. A friend request is sent. Once accepted, the friend is added to user’s friend list.
    4. User views their friend's content.
 
 **Extensions:**
+
    2a. The provided username is invalid or nonexistent - Fails to search for friend.
 
 **Variations:**
+
    4b. User chooses to unfollow a friend - Friend's is deleted from user’s friend list.
 
 ### Use Case 5: Writing Pineapple Diaries
@@ -157,6 +165,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 - User
 
 **Main Success Scenario:**
+
    1. User decides to add a new diary entry.
    2. User is prompted to fill in all required fields to ensure completeness.
    3. User has the option to attach photos to the diary entry for a visual representation.
@@ -167,11 +176,13 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
    8. User deletes any diary entry they no longer wish to keep.
 
 **Extensions:**
+
   2a. User attempts to save an entry with incomplete fields - Prompted to complete all fields before saving. 
   3b. User faces issues with photo upload - Provides alternative text or skips photo attachment. 
   4c. Category selection is unclear or inappropriate - User is given guidance or more category options. 
 
 **Variations:**
+
   5a. User changes the privacy setting of an existing entry - Updated privacy settings are immediately applied. 
   7b. User edits an entry multiple times - All changes are tracked and saved accordingly.
 
