@@ -79,37 +79,38 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 **Main Success Scenario:**
    1. User launches the app and is presented with the welcome screen.
    2. User selects the option to create a new account.
-   3. User provides their email, sets a password, and agrees to terms and conditions.
-   4. A confirmation email is sent to the provided email address.
-   5. User confirms the registration via the email link.
-   6. User returns to the app and logs in using the credentials.
-   7. User is navigated to the Home Screen.
+   3. User signs up.
+   4. User logs in using the credentials.
+   5. User is navigated to the Home Screen.
 
 **Extensions:**
-   1a. User tries to register with an email already in use - A message is displayed advising the user to log in or use a different email.
-   7a. Login credentials are incorrect - User is prompted to try again or reset the password.
+   3a. User tries to register with an email already in use - A message is displayed advising the user to log in or use a different email. 
+   4a. Login credentials are incorrect - Login fails
 
-### Use Case 2: Customizing Avatar and Farm on Home Screen
+### Use Case 2: Tutorial and Home Page
 
 **Goal:**
-- User desires to personalize the appearance of their avatar and farm.
+- User aims to get tips on how to grow pineapples and create a personalized pineapple plant profile with a chosen avatar. 
 
 **Primary Actor:**
 - User
 
 **Main Success Scenario:**
-   1. User navigates to the Home Screen.
-   2. User taps on the "Edit Profile" button.
-   3. User selects "Customize Avatar" from the dropdown menu.
-   4. User chooses new attire, hairstyles, and colors for the avatar.
-   5. User then selects "Customize Farm" and adjusts the layout, structures, and crops.
-   6. User reviews the changes and taps "Save".
+   1. User signs up and logs in for the first time.
+   2. User is directed to the tutorial page with information on growing pineapples.
+   3. After the tutorial, the user is prompted to enter details for a new pineapple plant.
+   4. User chooses an avatar from five available options for personalization.
+   5. On the "make plant page," the user inputs the plant name, plant height, and uploads a picture of their plant.
+   6. When revisiting the app, the user bypasses the tutorial and is directed to the Home page.
+   7. On the Home page, the user can view information about their pineapple, its picture, and the chosen avatar. 
 
 **Extensions:**
-   6a. A system error prevents saving - A message informs the user to try again later.
+   2a. Tutorial information is unclear - User seeks additional help or skips the tutorial. 
+   3b. User skips entering pineapple plant details - A default plant profile is created. 
+   4c. User does not select an avatar - A random avatar is assigned. 
 
 **Variations:**
-   6b. User taps "Cancel" - All modifications are discarded, and user remains on Home Screen.
+   6b. User requests to revisit the tutorial - Tutorial is accessible from the settings menu.
 
 ### Use Case 3: Utilizing Pineapple Disease Prediction Model
 
@@ -121,8 +122,8 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **Main Success Scenario:**
    1. User navigates to the "Disease Prediction" section.
-   2. User inputs details like soil type, water level, and recent weather conditions.
-   3. System processes the data and provides a detailed report indicating potential diseases, their likelihood, and recommended preventive actions.
+   2. User inputs weather details.
+   3. System processes the data and provides the likelihood of pineapple getting FCR recommends preventive actions.
 
 **Extensions:**
    2a. User provides inconsistent or conflicting data - A message prompts them to review their inputs.
@@ -130,41 +131,49 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 ### Use Case 4: Adding, Viewing, and Interacting with Friends
 
 **Goal:**
-- User desires to connect with friends, view their farms, and interact with their content.
+- User desires to connect with friends and view their pineapple details
 
 **Primary Actor:**
 - User
 
 **Main Success Scenario:**
    1. User navigates to the "Friends" tab.
-   2. User taps "Add Friend" and inputs their friend's unique user ID.
-   3. A friend request is sent. Once accepted, the friend's farm and posts appear in the user's feed.
-   4. User views and interacts (likes, comments) with their friend's content.
+   2. User searches for a friend using their Username and sends a request.
+   3. A friend request is sent. Once accepted, the friend is added to user’s friend list.
+   4. User views their friend's content.
 
 **Extensions:**
-   2a. The provided user ID is invalid or nonexistent - A message informs the user to verify the user ID.
+   2a. The provided username is invalid or nonexistent - Fails to search for friend.
 
 **Variations:**
-   4b. User chooses to unfollow a friend - Friend's content no longer appears in the user's feed.
+   4b. User chooses to unfollow a friend - Friend's is deleted from user’s friend list.
 
-### Use Case 5: Receiving and Interacting with Notifications
+### Use Case 5: Writing Pineapple Diaries
 
 **Goal:**
-- User wants to receive relevant push notifications and react appropriately.
+- User desires to manage (create, read, update, and delete) diary entries with enhanced functionality, including photo attachments, categorization, and privacy controls.
 
 **Primary Actor:**
 - User
 
 **Main Success Scenario:**
-   1. A friend interacts with the user's post or a task in the app is due.
-   2. User receives a notification with a brief description of the event.
-   3. User taps on the notification and is taken to the relevant section or feature in the app.
+   1. User decides to add a new diary entry.
+   2. User is prompted to fill in all required fields to ensure completeness.
+   3. User has the option to attach photos to the diary entry for a visual representation.
+   4. User chooses a category for the diary entry to classify its topic or theme.
+   5. User selects the privacy setting for the entry (private or public).
+   6. User saves the new diary entry.
+   7. User reviews and edits existing diary entries, updating information as needed.
+   8. User deletes any diary entry they no longer wish to keep.
 
 **Extensions:**
-   3a. Due to a system glitch, tapping the notification doesn't redirect the user - A message suggests navigating manually.
+  2a. User attempts to save an entry with incomplete fields - Prompted to complete all fields before saving. 
+  3b. User faces issues with photo upload - Provides alternative text or skips photo attachment. 
+  4c. Category selection is unclear or inappropriate - User is given guidance or more category options. 
 
 **Variations:**
-   3b. User navigates to "Settings" and opts out of certain notification types.
+  5a. User changes the privacy setting of an existing entry - Updated privacy settings are immediately applied. 
+  7b. User edits an entry multiple times - All changes are tracked and saved accordingly.
 
 ## User Stories
 ### 1. Login, Sign-up, and Onboarding Tutorial
@@ -175,10 +184,10 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 
 **Acceptance Criteria**
 
-1.	Given I am on the sign-up page, I must be required to input all the fields: username, email (in the correct format), password, and password confirmation.
-2.	Given I am on the sign-up page, when I input an email that is already registered, I should receive an error message indicating that the email is already taken.
-3.	Given I am on the sign-up page, I should ensure that the passwords I enter are longer than 6 characters and that the password and confirmation match.
-4.	Given I am on the login page, I must be required to input all the fields: username, email, password and password confirmation.
+1. Given I am on the sign-up page, I must be required to input all the fields: username, email (in the correct format), password, and password confirmation.
+2. Given I am on the sign-up page, when I input an email that is already registered, I should receive an error message indicating that the email is already taken.
+3. Given I am on the sign-up page, I should ensure that the passwords I enter are longer than 6 characters and that the password and confirmation match.
+4. Given I am on the login page, I must be required to input all the fields: username, email, password and password confirmation.
 
 ### 2. Tutorial and Home Page
 **User Story:**
@@ -186,12 +195,12 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 As a user, I want to have a seamless onboarding experience when I first sign up for the app, which includes a tutorial and a personalized pineapple plant profile. Additionally, I want to be able to choose an avatar for a fun and personalized touch.
 
 **Acceptance Criteria:**
-1.	Given it's my first time logging in after signing up, when I access the app, I should be directed to the tutorial page, which provides a brief summary of how to grow pineapples.
-2.	Given it's my first time logging in after signing up, after completing the tutorial, I should be prompted to input pineapple data to create a new pineapple plant.
-3.	Given it's my first time logging in after signing up, I should be required to choose among 5 different avatars for a cute and personal experience.
-4.	Given it's my first time logging in after signing up, on the "make plant page," I should be required to input plant name, plant height, and a picture of my plant to create my own pineapple plant.
-5.	Given I revisit the app, I shouldn't be shown the tutorial again and go right to Home page.
-6.	Given I am at home page, I should be able to see information about my pineapple and its picture and avatar.
+1. Given it's my first time logging in after signing up, when I access the app, I should be directed to the tutorial page, which provides a brief summary of how to grow pineapples.
+2. Given it's my first time logging in after signing up, after completing the tutorial, I should be prompted to input pineapple data to create a new pineapple plant.
+3. Given it's my first time logging in after signing up, I should be required to choose among 5 different avatars for a cute and personal experience.
+4. Given it's my first time logging in after signing up, on the "make plant page," I should be required to input plant name, plant height, and a picture of my plant to create my own pineapple plant.
+5. Given I revisit the app, I shouldn't be shown the tutorial again and go right to Home page.
+6. Given I am at home page, I should be able to see information about my pineapple and its picture and avatar.
 
 ### 3. Diary Entries
 **User Story:**
