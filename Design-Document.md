@@ -14,8 +14,8 @@ This is a design document for an Android app 'I'm pine thank you'
    * Slightly revised the testing framework.
 + Version 1.3 (Latest)
    * Revised user stories.
-   * Add details about our prediction model and our testing methods for the model.
-
+   * Modified wireframe
+   * Modified frontend UI design details to match our change in scope
 
 
 # System Design
