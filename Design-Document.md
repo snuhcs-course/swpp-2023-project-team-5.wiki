@@ -204,9 +204,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 # Frontend Design
 
 ### Log in/Sign up
-![loginnew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/904bf2d5-0d22-4f89-8f2a-1c7c10ed7fbe)
 
-
+![loginNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/cdaed3c4-bd34-4a04-926d-1f77302e2523)
 
 **1. Log in Page**
 
@@ -223,7 +222,9 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - A few pages to introduce new users to the app's features.
 
 ### Home
-![homenew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/54e15761-fece-4ce1-a28b-0d4b48802e87)
+
+![homeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/42790468-6784-4f31-a779-886831107bc3)
+
 
 **1. Home/Main Page**
 
@@ -238,8 +239,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - The user can edit pineapple details.
 
 ### Pineapple Diaries
-![diarynew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/7a6e0fea-6f9d-489a-a06e-191243279d09)
 
+![diaryNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/c92e23ef-afd0-4f14-b8ef-1845f4906975)
 
 **1. New Diary Page**
 
@@ -257,8 +258,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - Editing the information is enabled, and clicking on the “Save” button will reflect the changes.
 
 ### Prediction Model
-![prenew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/c6b27017-d2a8-4c43-af1c-1ac2e5640fc5)
-
+![predictionNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/37806f21-bdf1-464a-a1ad-abaeee19926a)
 
 **1. Input Page**
 
@@ -270,8 +270,8 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - The user can view brief pineapple disease prediction results & tips based on the imputed data from the Input Page.
 
 ### Friends
-![friendsnew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/6895e3cb-86ca-4f54-975a-8e4c465a182f)
 
+![friendsNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/efecb529-1d15-449b-8bcb-f1c57e635864)
 
 **1. Friend list Page**
 
@@ -290,16 +290,12 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 - If the user clicks on one of the friend’s diary lists, the user is redirected to the Friends Diary Detail Page and can view that diary in detail. 
 
 
-### Friends Request Page
-![friendRequestNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/f17997c1-7dcd-4877-b509-05dcee2b3aa0)
-
-- Shows all the friend requests and the user can choose whether to accept or decline the request. Upon request, the friend is added to the user's friend list and upon decline, the request is deleted.
 
 # WireFrame
 
 **Adding it all up**
 
-![wireFrameNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/580b2334-0777-4508-ba9e-30749a45e189)
+![wireFrameNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/055b7aec-3f8a-44b3-bc6a-b32ffbabc63a)
 
 
 # Testing Plan
