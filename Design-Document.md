@@ -295,7 +295,7 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 
 **Adding it all up**
 
-![wireFrameNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/055b7aec-3f8a-44b3-bc6a-b32ffbabc63a)
+![wireframeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/59e7ead5-5d3a-401d-9bd5-f2250a75216a)
 
 
 # Testing Plan
