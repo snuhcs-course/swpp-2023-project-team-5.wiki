@@ -277,7 +277,7 @@ As a user, I want to connect with friends, see their pineapples, and engage with
    4. **Compatibility:**
     - The app should be compatible with at least the latest three versions of Android OS to accommodate a majority of users while considering the rapid updates of mobile OS.
 
-## Wirefram
-![wireFrameNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/3eb30c34-257b-4a7a-87ee-5b641d699223)
-e
+## Wireframe
+
+![wireframeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/d5230bff-285d-43e3-bd46-f77352c5f393)
 
