@@ -8,10 +8,13 @@
    * Modify the wireframe to highlight the directional flow between screens, ensuring the user's journey through the application is intuitive and clear.
 + **Version 1.2**
    * Slightly edited the format of this document
-+ **Version 1.3 (Latest)**
++ **Version 1.3**
    * Revised user stories
    * Modified use cases
    * Modified wireframe
+
++ **Version 1.4 (Latest)**
+   * Revised use case and user stories for the friends feature - changed from request to follow
 
 ## Service Name
 
@@ -138,7 +141,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
    2a. User provides inconsistent or conflicting data - A message prompts them to review their inputs.
 
-### Use Case 4: Adding, Viewing, and Interacting with Friends
+### Use Case 4: Following, Viewing, and Interacting with Friends
 
 **Goal:**
 - User desires to connect with friends and view their pineapple details
@@ -149,8 +152,8 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 **Main Success Scenario:**
 
    1. User navigates to the "Friends" tab.
-   2. User searches for a friend using their Username and sends a request.
-   3. A friend request is sent. Once accepted, the friend is added to user’s friend list.
+   2. User searches for a friend using their Username and follows.
+   3. The friend is added to user’s friend list.
    4. User views their friend's content.
 
 **Extensions:**
@@ -257,9 +260,7 @@ As a user, I want to connect with friends, see their pineapples, and engage with
 
 **Acceptance Criteria:**
 
-1. Given I've sent a friend request, when the request is pending, then I can see the status as "Awaiting Confirmation".
-2. Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
-3. Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
+1. Given I am in the Friends Page and I searched a friend, when I click follow, then I can see friends pineapple details.
 
 ## Non-Functional Requirements
 
