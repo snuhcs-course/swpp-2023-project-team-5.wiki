@@ -21,6 +21,7 @@ This is a design document for an Android app 'I'm pine thank you'
    * Modified data model with diary model included
    * Added specific implementation details for our prediction model
    * Modified friends use case
+   * Added Open Weather API feature
 
 
 # System Design
@@ -138,6 +139,9 @@ The server used Django-Rest-Framework (DRF) to power rest-API server and it is h
 
 - **Database**  
 Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with our server.
+
+- **Weather API**
+Open Weather API for default values in prediction model.
 
 ## Machine Learning Model 
 
