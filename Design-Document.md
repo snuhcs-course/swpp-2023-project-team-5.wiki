@@ -12,10 +12,15 @@ This is a design document for an Android app 'I'm pine thank you'
    * Edit system architecture with a newly adapted architecture (Firebase for Authserver and model serve from the client).
    * Include details on prediction model testing (error metrics used, performance testing).
    * Slightly revised the testing framework.
-+ **Version 1.3 (Latest)**
++ **Version 1.3**
    * Revised user stories.
    * Modified wireframe
    * Modified frontend UI design details to match our change in scope
++ **Version 1.4 (Latest)**
+   * Modified class diagram
+   * Modified data model with diary model included
+   * Added specific implementation details for our prediction model
+   * Modified friends use case
 
 
 # System Design
@@ -134,23 +139,86 @@ The server used Django-Rest-Framework (DRF) to power rest-API server and it is h
 - **Database**  
 Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with our server.
 
-- **Machine Learning Model**  
+## Machine Learning Model 
+
    1. **Naive Data Analysis**
       - Utilizing linear regression to determine the approximate correlation between input and output.
       - Conducting correlation analysis to figure out the relationships among input variables.
-   2. **Reducing Variable**
-      - Applying the Granger-Causality test for variable reduction.
-   3. **Stationarity**
-      - Employing differencing methods to make data stationary for training.
-   4. **Data Augmenting Methods**
-      - Implementing data augmenting methods to increase the amount of training data and thus increase the accuracy of our prediction model.
-   5. **Prediction Model**
-      - Building prediction models by splitting data into train and test sets.
+
+<img width="1124" alt="naiive" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/5de509df-1156-4fd3-b81d-adfdfa93586f">
+
+   2. **Stationarity**
+      - ADF test for testing stationarity and employ differencing methods to make data stationary for training.
+
+<img width="512" alt="diff" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/0f358d15-057d-4a3a-9c39-55d523b9f08c">
+
+
+   3. **Prediction Model**
+      - Building prediction models by splitting data into train and test sets (90:10 ratio)
       - Utilizing the VAR mode and VARIMA model for predictions.
-   6. **Model Accuracy Assessment**
+
+<img width="500" alt="prediction" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/7ff8fbee-9b23-4427-9879-713b9683cb2c">
+
+   4. **Model Enhancement**
+        : Data Augmentation and Variable Reduction using Granger-Causality test
+     
+   **Scaling**
+ 
+<img width="350" alt="scaling" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/2a7ec3b3-d4ce-4dd7-a66a-d89e25949012">
+
+   **Jittering**
+
+<img width="354" alt="jittering" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/3d0048cc-ff85-42c3-981d-bd543f3ccb69">
+
+   **Magnitude Warping**
+
+<img width="375" alt="mag" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/17e87313-436d-4324-a218-2e2a3d303b59">
+
+   **Results**: Much more accurate model
+
+![data aug prediction](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/59de0772-7fdf-4658-a422-b4ac60c04302)
+   
+   5. **Model Accuracy Assessment**
       - Evaluating the accuracy of the prediction model through error metrics.
+
       - Checking for overfitting.
 
+      - Comparing VAR and VARIMA with different number of variables.
+
+      - Following is the comparison result:
+
+<img width="900" alt="varvarima and reduction" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/e3083477-8836-402c-9881-91f0c3de8501">
+
+## Prediction Model Evaluation
+
+### Test Environment Setup:
+- Isolate the test environment with all necessary libraries for VAR and VARIMA model execution.
+
+### Data Preparation:
+- Clean the dataset to handle missing values and outliers.
+
+### Testing Phases:
+
+**Phase 1: Accuracy Testing**
+- Compare model predictions with actual historical outcomes using SMAPE (Symmetric Mean Absolute Percentage Error) and RMSE (Root Mean Square Error) metrics.
+
+  - **SMAPE** is an accuracy measure based on percentage errors. It is defined as the average of the absolute differences between the predicted and actual values, divided by the average of the actual values, giving a percentage that describes the error size relative to the actual value. This metric is useful for comparative forecasting as it is scale-independent.
+
+  - **RMSE** measures the square root of the average of the squares of the errors. This metric emphasizes larger errors and is useful when large errors are particularly undesirable.
+
+**Phase 2: Performance Testing**
+- Analyze time series for stationarity and perform model fitting.
+- Conduct residual analysis to ensure residuals resemble white noise.
+
+**Phase 3: Scenario Testing**
+- Test models under varied weather scenarios to evaluate forecast reliability.
+
+**Phase 4: Robustness Testing**
+- Perform sensitivity analysis to assess model response to input variations.
+- Apply stress testing by evaluating model performance with large data volumes.
+
+**Phase 5: Model Comparisons**
+- Compare the performance with 5 variables against 6 variables using the predetermined error metrics.
 
 ## API List
 
@@ -277,12 +345,12 @@ Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with
 
 - The user can view the friend list. 
 - If the user clicks on one of the friends in the list, the user is redirected to the Friends Pineapple Page and can view the friend’s pineapple picture, avatar and and pine diaries.
-- If the user clicks on “Search” and searches friend, the user is redirected search/add friends and can add friends.
+- If the user clicks on “Search” and searches friend, the user is redirected follow/search friends page and can add friends.
 
-**2.  Add/Search Friend Page**
+**2.  Follow/Search Friend Page**
 
 - The user can search with the username, and the relevant user list appears as the search result.
-- If the user clicks on one of the add friend icons, and the friend accepts the request, that user is added to the Friend list Page. 
+- If the user clicks on one of the follow friend icons that user is added to the Friend list Page. 
 
 **3. Friends Pineapple Page**
 
@@ -361,44 +429,7 @@ As a user, I want to connect with friends, see their pineapples, and engage with
 
 **Acceptance Criteria:**
 
-1. Given I've sent a friend request, when the request is pending, then I can see the status as "Awaiting Confirmation".
-2. Given I receive a friend request, when I click on it, then I have the options to accept, decline, or block the requester.
-3. Given I am viewing a friend's farm, when I tap on their pineapple, then I see a summary of their recent activity and achievements.
-
-## Prediction Model Testing
-
-### Test Environment Setup:
-- Isolate the test environment with all necessary libraries for VAR and VARIMA model execution.
-
-### Data Preparation:
-- Clean the dataset to handle missing values and outliers.
-
-### Testing Phases:
-
-**Phase 1: Model Validation**
-- Implement k-fold cross-validation and record error estimates.
-
-**Phase 2: Accuracy Testing**
-- Compare model predictions with actual historical outcomes using SMAPE (Symmetric Mean Absolute Percentage Error) and RMSE (Root Mean Square Error) metrics.
-
-  - **SMAPE** is an accuracy measure based on percentage errors. It is defined as the average of the absolute differences between the predicted and actual values, divided by the average of the actual values, giving a percentage that describes the error size relative to the actual value. This metric is useful for comparative forecasting as it is scale-independent.
-
-  - **RMSE** measures the square root of the average of the squares of the errors. This metric emphasizes larger errors and is useful when large errors are particularly undesirable.
-
-**Phase 3: Performance Testing**
-- Analyze time series for stationarity and perform model fitting.
-- Conduct residual analysis to ensure residuals resemble white noise.
-
-**Phase 4: Scenario Testing**
-- Test models under varied weather scenarios to evaluate forecast reliability.
-
-**Phase 5: Robustness Testing**
-- Perform sensitivity analysis to assess model response to input variations.
-- Apply stress testing by evaluating model performance with large data volumes.
-
-**Phase 6: Model Comparisons**
-- Compare the performance with 5 variables against 6 variables using the predetermined error metrics.
-
+1. Given I am in the Friends Page and I searched a friend, when I click follow, then I can see friends pineapple details.
 
 ## Unit Testing & Integration Testing
 
@@ -411,7 +442,6 @@ As a user, I want to connect with friends, see their pineapples, and engage with
 **Integration Testing:**
 
 - Espresso for UI testing
-
 
 ### Coverage Goals:
 
