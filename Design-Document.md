@@ -32,7 +32,7 @@ This is a design document for an Android app 'I'm pine thank you'
 
 
 ## Class Diagram
-Classe used for each page
+Class used for each page
 
 <img width="945" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/14c87641-e41c-469a-841d-a2ca1f9e90b4"> 
 
