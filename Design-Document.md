@@ -32,7 +32,13 @@ This is a design document for an Android app 'I'm pine thank you'
 
 
 ## Class Diagram
-![imPine_class](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/eaa8cdf0-8333-4dfc-903b-ad597cbff3af)
+Classe used for each page
+
+<img width="945" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/14c87641-e41c-469a-841d-a2ca1f9e90b4"> 
+
+Class used for API calls and data management
+
+<img width="239" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/23e985b3-69eb-4af6-8ca9-d6f6f81efa17">
 
 
 ### Android/ Java Frontend
