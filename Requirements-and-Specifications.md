@@ -253,7 +253,7 @@ As a user, I want a prediction model to understand and counteract the fruitlet c
 2. Given I receive a disease likelihood result, when the risk is above a certain threshold, then I am provided with tips on treating or preventing that disease.
 
  
-### 5. Adding and Interacting with Friends
+### 5. Following and Interacting with Friends
 **User Story:**
 
 As a user, I want to connect with friends, see their pineapples, and engage with their diaries to share our pineapple cultivation experiences.
