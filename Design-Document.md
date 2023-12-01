@@ -62,6 +62,7 @@ The server used Django-Rest-Framework (DRF) to power rest-API server and it is h
 Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with our server.
 
 - **Weather API**
+
 Open Weather API for default values in prediction model.
 
 ## Machine Learning Model 
