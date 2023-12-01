@@ -36,7 +36,7 @@ Class used for each page
 
 <img width="945" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/14c87641-e41c-469a-841d-a2ca1f9e90b4"> 
 
-Class used for API calls and data management
+Class used for API calls and data manxfagement
 
 <img width="239" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/23e985b3-69eb-4af6-8ca9-d6f6f81efa17">
 
@@ -61,7 +61,7 @@ The server used Django-Rest-Framework (DRF) to power rest-API server and it is h
 - **Database**  
 Data is securely stored in an AWS RDS MySQL database, seamlessly integrated with our server.
 
-- **Weather API**
+- **Weather API**  
 Open Weather API for default values in prediction model.
 
 ## Machine Learning Model 
