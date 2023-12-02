@@ -23,13 +23,12 @@ This is a design document for an Android app 'I'm pine thank you'
    * Modified friends use case
    * Added Open Weather API feature
    * Added some design patterns that we used
-
+   * Added brief overview of our testing method
 
 # System Design
 
 ## System Architecture
 ![Service Architecture drawio (1)](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/e71d766e-9605-45c8-8945-3c3281129cba)
-
 
 
 ## Class Diagram
@@ -390,6 +389,16 @@ As a user, I want to connect with friends, see their pineapples, and engage with
 1. Given I am in the Friends Page and I searched a friend, when I click follow, then I can see friends pineapple details.
 
 ## Unit Testing & Integration Testing
+
+### Overview
+**Unit Testing**  
+In the development of our application, a rigorous approach was adopted for unit testing, particularly focusing on the data models integral to our API. This includes classes such as Diary.java and Friends.java. These unit tests are designed to validate the integrity and functionality of the data models, ensuring that they perform as expected in isolation. This step is crucial for verifying the correctness of individual components within the application.
+
+**Integration Testing**  
+Integration testing was conducted with specific emphasis on critical components of the user interface, namely AuthoLoginActivity.java and AuthSignupActivity.java. These tests are structured to ensure that these components interact seamlessly with each other and with the underlying system. By simulating real-world scenarios, the integration tests validate the cohesiveness and reliability of the application's user authentication flow.
+
+**Backend Testing**   
+For the backend, which is built on the Django framework, testing was primarily conducted manually using the Postman tool. This approach allowed for a thorough examination of the API's responses and error handling mechanisms. Through this process, we ensured that the API behaved as expected under various conditions, confirming the robustness and stability of the backend infrastructure.
 
 ### Framework to be Used:
 
