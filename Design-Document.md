@@ -41,7 +41,8 @@ Class used for API calls and data manxfagement
 <img width="239" alt="image" src="https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/23e985b3-69eb-4af6-8ca9-d6f6f81efa17">
 
 ## Backend Data Model
-![I'm_pine_thank_you-ER diagram](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/5ec59446-ab35-4879-8988-b6d8121071eb)
+![ImPineThankYou](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/63243692/a57f3f3c-93d0-42e0-90ec-81d5184f5b91)
+
 
 
 ## Implementation Detail
