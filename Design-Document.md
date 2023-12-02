@@ -410,12 +410,6 @@ For the backend, which is built on the Django framework, testing was primarily c
 
 - Espresso for UI testing
 
-### Coverage Goals:
-
-- Achieve at least 80% code coverage for unit testing, ensuring main functionalities are thoroughly tested
-
-- Achieve at least 70% code coverage for integration testing, ensuring all components work together effectively
-
 ### Strategies:
 
 **Unit Testing:** Done by Pair Programmers
