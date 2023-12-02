@@ -168,31 +168,31 @@ Open Weather API for default values in prediction model.
 | `/api/plant`                       | DELETE      | Delete a plant                  | plant_id                                        | 204 No Content<br>404 Not Found    | N/A                       |
 
 
-### Post Group
+### Diary Group
 
 | Endpoint                              | HTTP Method | Description                       | Request Parameters                          | Response Status Codes             | Response Body         |
 |---------------------------------------|-------------|-----------------------------------|---------------------------------------------|-----------------------------------|-----------------------|
-| `/api/posts/user/{user_id}`           | GET         | Get user's posts                  | User ID                                     | 200 OK<br>404 Not Found           | List of post objects  |
-| `/api/posts/{post_id}`                | GET         | Get a post by ID                  | User ID, Post ID                            | 200 OK<br>404 Not Found           | Post object           |
-| `/api/posts`                          | POST        | Create a new post                 | User ID (in request body), Post data (JSON) | 201 Created<br>400 Bad Request    | Created post object   |
-| `/api/posts`                          | PUT         | Update a post                     | User ID, Post ID, Post data (JSON)          | 200 OK<br>404 Not Found           | Updated post object   |
-| `/api/posts`                          | DELETE      | Delete a post                     | User ID, Post ID                            | 204 No Content<br>404 Not Found   | N/A                   |
+| `/api/diary/user/{user_id}`           | GET         | Get user's diaries                  |                                     | 200 OK<br>404 Not Found           | List of diary objects  |
+| `/api/diary/{diary_id}`                | GET         | Get a diary by ID                  |                            | 200 OK<br>404 Not Found           | Post object           |
+| `/api/diary`                          | POST        | Create a new diary                 | Diary data (JSON) | 201 Created<br>400 Bad Request    | Created post object   |
+| `/api/diary`                          | PUT         | Update the diary                     | Diary ID, Diary data (JSON)          | 200 OK<br>404 Not Found           | Updated post object   |
+| `/api/diary`                          | DELETE      | Delete the diary                     | Diary ID                            | 204 No Content<br>404 Not Found   | N/A                   |
 
 
 ### Follow Group
 
 | Endpoint                            | HTTP Method | Description                                                           | Request Parameters                | Response Status Codes           | Response Body           |
 |-------------------------------------|-------------|-----------------------------------------------------------------------|-----------------------------------|---------------------------------|-------------------------|
-| `/api/follows/{user_id}`            | GET         | Get users the user is following<br>or<br>Get users following the user | User ID<br>Query Option (bool)    | 200 OK<br>404 Not Found         | List of users           |
-| `/api/follows`                      | POST        | Follow a user                                                         | Target User ID                    | 201 Created<br>400 Bad Request  | Created follow object   |
-| `/api/follows`                      | DELETE      | Unfollow a user                                                       | Target User ID                    | 204 No Content<br>404 Not Found | N/A                     |
+| `/api/follows`            | GET         | Get users the user is following |    | 200 OK<br>404 Not Found         | List of users           |
+| `/api/follows`            | POST        | Follow a user                                                         | Target User ID                    | 201 Created<br>400 Bad Request  | Created follow object   |
+| `/api/follows`            | DELETE      | Unfollow the user                                                       | Target User ID                    | 204 No Content<br>404 Not Found | N/A                     |
 
 
 ### Disease Predict Group
 
 | Endpoint              | HTTP Method | Description                  | Request Parameters                                                                                           | Response Status Codes      | Response Body             |
 |-----------------------|-------------|------------------------------|--------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------|
-| `/api/disease`        | POST        | Calculate disease probability| Plant ID<br>humidity (float, optional)<br>temperature (float, optional)<br>last_watered_days (int, optional) | 200 OK, 400 Bad Request    | Probability of disease (%)|
+| `/api/disease`        | POST        | Calculate disease probability| T_mean(float)<br> Wind_speed(float)<br>Rain(float)<br>Humidity(float) <br>Cloud(float)| 200 OK, 400 Bad Request    | Probability of disease (%)|
 
 # Frontend Design
 
