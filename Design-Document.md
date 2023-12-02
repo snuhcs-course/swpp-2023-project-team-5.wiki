@@ -18,7 +18,6 @@ This is a design document for an Android app 'I'm pine thank you'
    * Modified frontend UI design details to match our change in scope
 + **Version 1.4 (Latest)**
    * Modified class diagram
-   * Modified data model with diary model included
    * Added specific implementation details for our prediction model
    * Modified friends use case
    * Added Open Weather API feature
