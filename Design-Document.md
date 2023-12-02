@@ -24,6 +24,9 @@ This is a design document for an Android app 'I'm pine thank you'
    * Added Open Weather API feature
    * Added some design patterns that we used
    * Added brief overview of our testing method
+   * Update datamodel diagram
+   * Update API parameters and name
+
 
 # System Design
 
