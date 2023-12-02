@@ -19,7 +19,7 @@ This is a design document for an Android app 'I'm pine thank you'
 + **Version 1.4 (Latest)**
    * Modified class diagram
    * Added specific implementation details for our prediction model
-   * Modified friends use case
+   * Modified friends user story
    * Added Open Weather API feature
    * Added some design patterns that we used
    * Added brief overview of our testing method
