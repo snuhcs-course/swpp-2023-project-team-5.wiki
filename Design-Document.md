@@ -22,6 +22,7 @@ This is a design document for an Android app 'I'm pine thank you'
    * Added specific implementation details for our prediction model
    * Modified friends use case
    * Added Open Weather API feature
+   * Added some design patterns that we used
 
 
 # System Design
