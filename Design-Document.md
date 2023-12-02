@@ -394,14 +394,16 @@ As a user, I want to connect with friends, see their pineapples, and engage with
 ## Unit Testing & Integration Testing
 
 ### Overview
-**Unit Testing**  
-In the development of our application, a rigorous approach was adopted for unit testing, particularly focusing on the data models integral to our API. This includes classes such as Diary.java and Friends.java. These unit tests are designed to validate the integrity and functionality of the data models, ensuring that they perform as expected in isolation. This step is crucial for verifying the correctness of individual components within the application.
+**Unit Testing**   
+In the development of our application, a rigorous approach was adopted for unit testing, particularly focusing on the data models integral to our API. This includes classes such as Diary.java and Friends.java. These unit tests are designed to validate the integrity and functionality of the data models, ensuring that they perform as expected in isolation. 
 
-**Integration Testing**  
-Integration testing was conducted with specific emphasis on critical components of the user interface, namely AuthoLoginActivity.java and AuthSignupActivity.java. These tests are structured to ensure that these components interact seamlessly with each other and with the underlying system. By simulating real-world scenarios, the integration tests validate the cohesiveness and reliability of the application's user authentication flow.
+**Integration Testing**   
+Integration testing was conducted with specific emphasis on critical components of the user interface, such as AuthoLoginActivity.java and AuthSignupActivity.java. These tests are structured to ensure that these components interact seamlessly with each other and with the underlying system. By simulating real-world scenarios, the integration tests validate the cohesiveness and reliability of our application.
 
-**Backend Testing**   
-For the backend, which is built on the Django framework, testing was primarily conducted manually using the Postman tool. This approach allowed for a thorough examination of the API's responses and error handling mechanisms. Through this process, we ensured that the API behaved as expected under various conditions, confirming the robustness and stability of the backend infrastructure.
+**Backend Testing**  
+For the backend, which is built on the Django framework, at first, testing was primarily conducted manually using the Postman tool. This approach allowed for a thorough examination of the API's responses and error handling mechanisms. Through this process, we ensured that the API behaved as expected under various conditions, confirming the robustness and stability of the backend infrastructure.
+Afterwards we achieved 77% percent coverage for our backend testing.
+
 
 ### Framework to be Used:
 
