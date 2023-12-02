@@ -291,6 +291,38 @@ Open Weather API for default values in prediction model.
 
 ![wireframeNew](https://github.com/snuhcs-course/swpp-2023-project-team-5/assets/113978737/59e7ead5-5d3a-401d-9bd5-f2250a75216a)
 
+# Design Patterns Used
+
+## Builder Pattern
+The Builder Pattern is a creational design pattern that allows for the construction of complex objects step by step. This pattern is particularly useful when an object must be created with many optional and required parameters. It helps in enhancing the readability and maintainability of code, especially when dealing with objects that contain numerous attributes.
+
+**Key Features:**   
+- Separation of Construction and Representation: 
+The Builder pattern separates the construction of a complex object from its representation, allowing the same construction process to create different representations.
+- Immutability: Often used to build immutable objects since all necessary parameters are available at the point of object creation.
+Fluent Interface: Builders frequently employ a fluent API, making client code more readable.
+
+**Purpose and Application in Our Project:**   
+In our code, the Diary class uses the Builder pattern. This is evident in the inner static Builder class within the Diary class.
+
+- Complex Object Creation: A Diary object has various attributes like title, content, category, privacy status, etc. Using the Builder pattern allows for a clear and concise way of creating a Diary object with specific attributes set and others left as defaults.
+- Enhanced Readability: The Builder pattern makes the client code that creates a Diary instance more readable and easier to understand.
+- Maintainability: When new fields are added to the Diary class in the future, the Builder can be easily extended without affecting existing client code.
+
+ 
+## Observer Pattern
+The Observer Pattern is a behavioral design pattern that defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically. It's often used for implementing distributed event handling systems and is crucial in the Model-View-Controller (MVC) architectural pattern.
+
+**Key Features:**
+- Decoupling: The Observer pattern promotes loose coupling between the subject (observable) and its observers.
+Real-time Updates: It allows for real-time notification and updates to multiple observer objects when a subject changes its state.
+
+**Purpose and Application in Our Project:**   
+In our code, the DiaryData class and DiaryObserver interface employ the Observer pattern.
+
+- Notification System: Whenever a Diary is added or modified (setDiaries), all registered observers are notified. This is particularly useful in scenarios where different parts of the system (like UI components) need to be updated in response to changes in diary data.
+- Scalability and Flexibility: As the application grows, more observers can be easily added or removed at runtime, thus making the system more scalable and flexible.
+- Separation of Concerns: The Observer pattern helps in separating the core or business logic of the application from the user interface. The DiaryData class does not need to know about the specific implementation of its observers.
 
 # Testing Plan
 
