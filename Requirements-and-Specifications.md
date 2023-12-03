@@ -15,6 +15,7 @@
 
 + **Version 1.4 (Latest)**
    * Revised use case and user stories for the friends feature - changed from request to follow
+   * Updated user stories for UAT
 
 ## Service Name
 
