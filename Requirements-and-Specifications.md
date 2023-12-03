@@ -214,10 +214,10 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 3. Given I am on the sign-up page, I should ensure that the passwords I enter are longer than 6 characters and that the password and confirmation match.
 4. Given I am on the login page, I must be required to input all the fields: username, email, password and password confirmation.
 
-### 2. Tutorial and Home Page
+### 2. Making plant profile and Home Page
 **User Story:**
 
-As a user, I want to have a seamless onboarding experience when I first sign up for the app, which includes a tutorial and a personalized pineapple plant profile. Additionally, I want to be able to choose an avatar for a fun and personalized touch.
+As a user, I want to make a new plant profile when I first sign up for the app, which includes a tutorial and a personalized pineapple plant profile. Additionally, I want to be able to choose an avatar for a fun and personalized touch.
 
 **Acceptance Criteria:**
 1. Given it's my first time logging in after signing up, when I access the app, I should be directed to the tutorial page, which provides a brief summary of how to grow pineapples.
