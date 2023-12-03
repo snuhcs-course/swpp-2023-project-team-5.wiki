@@ -332,7 +332,7 @@ In our code, the DiaryData class and DiaryObserver interface employ the Observer
 
 ## Acceptance Testing
 
-### 1. Login, Sign-up, and Onboarding Tutorial
+### 1. Login and Sign-up
 
 **User Story:**
 
