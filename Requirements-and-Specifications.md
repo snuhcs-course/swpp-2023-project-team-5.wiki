@@ -205,7 +205,7 @@ The app is not just about growing a plant but about enjoying a fresh, new activi
 
 **User Story:**
 
-As a new user, I want to sign up, log in, and be guided through a tutorial so I can understand how to grow pineapples and make an account of my pineapple plant.
+As a new user, I want to sign up, log in, and be guided through a tutorial so I can make an account of my pineapple plant and understand how to grow pineapples.
 
 **Acceptance Criteria**
 
@@ -213,19 +213,19 @@ As a new user, I want to sign up, log in, and be guided through a tutorial so I 
 2. Given I am on the sign-up page, when I input an email that is already registered, I should receive an error message indicating that the email is already taken.
 3. Given I am on the sign-up page, I should ensure that the passwords I enter are longer than 6 characters and that the password and confirmation match.
 4. Given I am on the login page, I must be required to input all the fields: username, email, password and password confirmation.
+5. Given I input valid authentication data and logging in for the first time, I should be navigated to tutorial page where I can see tips on how to grow pineapples so that I can start growing pineapples.
 
-### 2. Making plant profile and Home Page
+### 2. Making Plant Profile and Home Page
 **User Story:**
 
-As a user, I want to make a new plant profile when I first sign up for the app, which includes a tutorial and a personalized pineapple plant profile. Additionally, I want to be able to choose an avatar for a fun and personalized touch.
+As a user, I want to make a new plant profile when I first sign up for the app and want to be able to view my plant details in the homepage so that I can keep track of my pineapple.
 
 **Acceptance Criteria:**
-1. Given it's my first time logging in after signing up, when I access the app, I should be directed to the tutorial page, which provides a brief summary of how to grow pineapples.
-2. Given it's my first time logging in after signing up, after completing the tutorial, I should be prompted to input pineapple data to create a new pineapple plant.
-3. Given it's my first time logging in after signing up, I should be required to choose among 5 different avatars for a cute and personal experience.
-4. Given it's my first time logging in after signing up, on the "make plant page," I should be required to input plant name, plant height, and a picture of my plant to create my own pineapple plant.
-5. Given I revisit the app, I shouldn't be shown the tutorial again and go right to Home page.
-6. Given I am at home page, I should be able to see information about my pineapple and its picture and avatar.
+1. Given it's my first time logging in after signing up, after completing the tutorial, I should be prompted to input pineapple data to create a new pineapple plant.
+2. Given it's my first time logging in after signing up, I should be required to choose among 5 different avatars for a cute and personal experience.
+3. Given it's my first time logging in after signing up, on the "make plant page," I should be required to input plant name, plant height, and a picture of my plant to create my own pineapple plant.
+4. Given I revisit the app, I shouldn't be shown the tutorial again and go right to Home page.
+5. Given I am at home page, I should be able to see information about my pineapple and its picture and avatar.
 
 ### 3. Diary Entries
 **User Story:**
